@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PrismSnap.Mac.PinWindow"
+        Title="PrismSnap Pin"
+        Topmost="True"
+        SystemDecorations="BorderOnly"
+        CanResize="True"
+        WindowStartupLocation="CenterScreen"
+        Width="480" Height="320"
+        Background="#1E1E1E">
+  <Grid RowDefinitions="Auto,*">
+    <Border Grid.Row="0" Background="#2A2F3A" Padding="8,4" PointerPressed="OnTitleBarPressed">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="6">
+          <Slider x:Name="OpacitySlider" Minimum="0.25" Maximum="1.0" Value="1.0" Width="76"
+                  VerticalAlignment="Center" ValueChanged="OnOpacityChanged" ToolTip.Tip="Opacity / 透明度" />
+          <Button Content="×" Padding="6,1" Click="OnCloseClick" />
+        </StackPanel>
+        <TextBlock x:Name="InfoLabel" Text="PrismSnap Pin · Wheel=Zoom · Esc=Close"
+                   VerticalAlignment="Center" FontSize="11" Foreground="#C8D0DC" />
+      </DockPanel>
+    </Border>
+    <Image x:Name="PinImage" Grid.Row="1" Stretch="Uniform"
+           PointerPressed="OnTitleBarPressed" PointerWheelChanged="OnImageWheel" />
+  </Grid>
+</Window>

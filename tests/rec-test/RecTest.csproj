@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework Condition="'$(PrismNet9)' != 'true'">net10.0-windows</TargetFramework><TargetFramework Condition="'$(PrismNet9)' == 'true'">net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable><NuGetAudit>false</NuGetAudit><NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+  <ItemGroup><Page Include="../../src/PrismSnap.Windows/Theme.xaml"><Link>Theme.xaml</Link></Page><Compile Include="../../src/PrismSnap.Windows/Send.cs;../../src/PrismSnap.Windows/Sharing/PngSource.cs;../../src/PrismSnap.Windows/Sharing/ClipboardBitmap.cs;../../src/PrismSnap.Windows/Sharing/ShellTarget.cs"/>
+    <Compile Include="../../src/PrismSnap.Windows/Media/*.cs" />
+    <Compile Include="../../src/PrismSnap.Windows/Capture/*.cs" Exclude="../../src/PrismSnap.Windows/Capture/Pin*.cs"/>
+    <Page Include="../../src/PrismSnap.Windows/Media/*.xaml" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+  </ItemGroup>
+</Project>
+

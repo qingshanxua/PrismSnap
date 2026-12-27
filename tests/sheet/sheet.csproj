@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>Exe</OutputType><TargetFramework Condition="'$(PrismNet9)' != 'true'">net10.0-windows10.0.19041.0</TargetFramework><TargetFramework Condition="'$(PrismNet9)' == 'true'">net9.0-windows10.0.19041.0</TargetFramework><UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms><Nullable>enable</Nullable><NuGetAudit>false</NuGetAudit><NoWarn>$(NoWarn);WFO0003</NoWarn><ImplicitUsings>disable</ImplicitUsings><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><Compile Include="../../src/PrismSnap.Windows/Images.cs;../../src/PrismSnap.Windows/OcrReading.cs;../../src/PrismSnap.Windows/OcrPixels.cs;../../src/PrismSnap.Windows/Media/ToolPaths.cs;../../src/PrismSnap.Windows/Sharing/PngSource.cs;../../src/PrismSnap.Windows/Sharing/ClipboardBitmap.cs;../../src/PrismSnap.Windows/Kit.cs;../../src/PrismSnap.Windows/PrintPreview.cs;../../src/PrismSnap.Windows/SheetDefaults.cs"/><PackageReference Include="Magick.NET-Q8-x64" Version="15.1.2"/></ItemGroup>
+</Project>
+

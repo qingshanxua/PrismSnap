@@ -1,0 +1,23 @@
+# .NET build artifacts
+bin/
+obj/
+out/
+dist/
+publish/
+*.user
+*.suo
+*.pdb
+
+# Portable runtime user data (NEVER commit user screenshots or settings)
+Data/
+*.portable
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.py[cod]

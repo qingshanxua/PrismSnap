@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>WinExe</OutputType>
+  <TargetFramework Condition="'$(PrismNet9)' != 'true'">net10.0-windows10.0.19041.0</TargetFramework>
+  <TargetFramework Condition="'$(PrismNet9)' == 'true'">net9.0-windows10.0.19041.0</TargetFramework>
+  <UseWPF>true</UseWPF>
+  <UseWindowsForms>true</UseWindowsForms>
+  <ImplicitUsings>disable</ImplicitUsings>
+  <Nullable>enable</Nullable>
+  <ApplicationManifest>app.manifest</ApplicationManifest>
+  <ApplicationIcon>Prism.ico</ApplicationIcon>
+  <AssemblyName>PrismSnap</AssemblyName>
+  <Product>棱镜截图 PrismSnap</Product>
+  <Version>2.0.0</Version>
+  <StartupObject>PrismSnap.App</StartupObject>
+  <!-- WPF starts the dispatcher. Declare PerMonitorV2 before both UI frameworks start. -->
+  <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  <NuGetAudit>false</NuGetAudit>
+ </PropertyGroup>
+ <ItemGroup>
+  <EmbeddedResource Include="Localization/English.tsv" LogicalName="PrismSnap.English.tsv" />
+  <EmbeddedResource Include="Localization/Regional.tsv" LogicalName="PrismSnap.Regional.tsv" />
+  <EmbeddedResource Include="Localization/Capture.tsv" LogicalName="PrismSnap.Capture.tsv" />
+  <EmbeddedResource Include="Handbook.en.md" WithCulture="false" LogicalName="PrismSnap.Handbook.en.md" />
+  <EmbeddedResource Include="GuideTemplate.html" LogicalName="PrismSnap.GuideTemplate.html" />
+  <EmbeddedResource Include="Handbook.md" LogicalName="PrismSnap.Handbook.md" />
+  <PackageReference Include="NAudio.Wasapi" Version="2.2.1"/>
+  <PackageReference Include="Magick.NET-Q8-x64" Version="15.1.2"/>
+ </ItemGroup>
+ <Target Name="PrismSnapNativeOutput" AfterTargets="Publish" Condition="'$(RuntimeIdentifier)' == 'win-x64'">
+  <ItemGroup>
+   <Sidecar Include="$(TargetDir)Magick.Native-Q8-x64.dll" Condition="'$(IncludeNativeLibrariesForSelfExtract)' != 'true'" />
+   <Sidecar Include="$(MSBuildProjectDirectory)\NOTICE.txt;$(MSBuildProjectDirectory)\Magick.NET.NOTICE.txt" />
+  </ItemGroup>
+  <Copy SourceFiles="@(Sidecar)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+  <Error Condition="'$(IncludeNativeLibrariesForSelfExtract)' != 'true' and !Exists('$(PublishDir)Magick.Native-Q8-x64.dll')" Text="Required native image library is missing from the output folder." />
+ </Target>
+</Project>

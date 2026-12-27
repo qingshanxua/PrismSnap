@@ -1,0 +1,71 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PrismSnap.Mac.MainWindow"
+        Title="棱镜截图 PrismSnap for macOS"
+        Width="1160" Height="760"
+        MinWidth="860" MinHeight="560"
+        WindowStartupLocation="CenterScreen">
+  <Grid RowDefinitions="Auto,Auto,*,Auto">
+    <Border Grid.Row="0" Padding="10,8" BorderThickness="0,0,0,1" BorderBrush="#33888888">
+      <WrapPanel Orientation="Horizontal" ItemHeight="32">
+        <Button x:Name="BtnRegion" Content="区域截图" Margin="0,0,6,0" Click="OnCaptureRegion" />
+        <Button x:Name="BtnWindow" Content="窗口截图" Margin="0,0,6,0" Click="OnCaptureWindow" />
+        <Button x:Name="BtnFull" Content="全屏截图" Margin="0,0,6,0" Click="OnCaptureFull" />
+        <Button x:Name="BtnDelay" Content="延时 3s" Margin="0,0,12,0" Click="OnCaptureDelay" />
+        <Button x:Name="BtnOpen" Content="打开图片" Margin="0,0,6,0" Click="OnOpenImage" />
+        <Button x:Name="BtnPin" Content="置顶贴图" Margin="0,0,12,0" Click="OnPinImage" />
+        <Button x:Name="BtnRecordMp4" Content="录屏 MP4" Margin="0,0,6,0" Click="OnToggleRecordMp4" />
+        <Button x:Name="BtnRecordGif" Content="录屏 GIF" Margin="0,0,12,0" Click="OnToggleRecordGif" />
+        <Button x:Name="BtnTheme" Content="深/浅主题" Margin="0,0,6,0" Click="OnToggleTheme" />
+        <Button x:Name="BtnLang" Content="EN / 中文" Click="OnToggleLang" />
+      </WrapPanel>
+    </Border>
+
+    <Border Grid.Row="1" Padding="10,6" BorderThickness="0,0,0,1" BorderBrush="#22888888">
+      <WrapPanel Orientation="Horizontal" ItemHeight="30">
+        <RadioButton x:Name="ToolRect" GroupName="Tools" Content="矩形" IsChecked="True" Margin="0,0,8,0" Click="OnToolChanged" />
+        <RadioButton x:Name="ToolArrow" GroupName="Tools" Content="箭头" Margin="0,0,8,0" Click="OnToolChanged" />
+        <RadioButton x:Name="ToolBrush" GroupName="Tools" Content="画笔" Margin="0,0,8,0" Click="OnToolChanged" />
+        <RadioButton x:Name="ToolMosaic" GroupName="Tools" Content="马赛克" Margin="0,0,8,0" Click="OnToolChanged" />
+        <RadioButton x:Name="ToolBlur" GroupName="Tools" Content="模糊" Margin="0,0,8,0" Click="OnToolChanged" />
+        <RadioButton x:Name="ToolText" GroupName="Tools" Content="文字" Margin="0,0,10,0" Click="OnToolChanged" />
+
+        <ComboBox x:Name="ColorBox" SelectedIndex="0" Width="96" Margin="0,0,6,0" SelectionChanged="OnColorChanged">
+          <ComboBoxItem Content="红 Red" />
+          <ComboBoxItem Content="蓝 Blue" />
+          <ComboBoxItem Content="绿 Green" />
+          <ComboBoxItem Content="黄 Yellow" />
+          <ComboBoxItem Content="白 White" />
+          <ComboBoxItem Content="黑 Black" />
+        </ComboBox>
+
+        <NumericUpDown x:Name="StrokeBox" Value="4" Minimum="1" Maximum="24" Increment="1" Width="86" Margin="0,0,8,0" />
+        <TextBox x:Name="AnnotationTextBox" Watermark="文字标注内容 / Text..." Width="160" Margin="0,0,10,0" />
+
+        <Button x:Name="BtnUndo" Content="撤销" Margin="0,0,6,0" Click="OnUndo" />
+        <Button x:Name="BtnRedo" Content="重做" Margin="0,0,6,0" Click="OnRedo" />
+        <Button x:Name="BtnClear" Content="清空标注" Margin="0,0,12,0" Click="OnClear" />
+        <Button x:Name="BtnCopy" Content="复制图像" Margin="0,0,6,0" Click="OnCopyClipboard" />
+        <Button x:Name="BtnSavePng" Content="导出 PNG" Margin="0,0,6,0" Click="OnSavePng" />
+        <Button x:Name="BtnSaveJpg" Content="导出 JPG" Click="OnSaveJpg" />
+      </WrapPanel>
+    </Border>
+
+    <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto" Background="#16181D">
+      <Grid HorizontalAlignment="Center" VerticalAlignment="Center" Margin="16">
+        <Image x:Name="CanvasImage"
+               Stretch="None"
+               PointerPressed="OnCanvasPressed"
+               PointerMoved="OnCanvasMoved"
+               PointerReleased="OnCanvasReleased" />
+      </Grid>
+    </ScrollViewer>
+
+    <Border Grid.Row="3" Padding="10,6" BorderThickness="0,1,0,0" BorderBrush="#33888888">
+      <DockPanel>
+        <TextBlock x:Name="MetaLabel" DockPanel.Dock="Right" FontSize="12" Opacity="0.8" />
+        <TextBlock x:Name="StatusLabel" FontSize="12" Text="就绪 / Ready" />
+      </DockPanel>
+    </Border>
+  </Grid>
+</Window>

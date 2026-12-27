@@ -1,0 +1,141 @@
+<Window x:Class="PrismSnap.RecorderWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="录屏工作室  ·  PrismSnap" ResizeMode="CanMinimize" 
+ Width="570" SizeToContent="Height" WindowStartupLocation="CenterScreen" Background="#F5F7FB" Foreground="#182638"
+ FontFamily="Microsoft YaHei UI" FontSize="13">
+ <Window.Resources>
+  <Style x:Key="head" TargetType="TextBlock">
+   <Setter Property="Foreground" Value="#334657"/><Setter Property="Margin" Value="0,0,0,7"/>
+   <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style x:Key="card" TargetType="Border">
+   <Setter Property="CornerRadius" Value="11"/><Setter Property="Background" Value="White"/>
+   <Setter Property="Padding" Value="17,14"/><Setter Property="Margin" Value="0,0,0,10"/>
+   <Setter Property="BorderBrush" Value="#E0E6EF"/><Setter Property="BorderThickness" Value="1"/>
+  </Style>
+ </Window.Resources>
+ <StackPanel>
+  <ScrollViewer x:Name="Setup" VerticalScrollBarVisibility="Auto">
+   <StackPanel Margin="18,15,18,0">
+    <Grid Margin="2,0,0,13">
+     <Grid.ColumnDefinitions><ColumnDefinition Width="42*"/><ColumnDefinition Width="58*"/></Grid.ColumnDefinitions>
+     <Viewbox Grid.Column="1" StretchDirection="DownOnly" HorizontalAlignment="Right"><StackPanel Orientation="Horizontal">
+      <Button Click="Rescue" Margin="0,0,7,0" Padding="12,9" ToolTip="从输出文件夹中恢复意外中断的临时片段">恢复片段</Button>
+      <Button Click="ConvertFile" Padding="10,9" Margin="0,0,7,0">转码与提取</Button>
+      <Button Click="Edit" Padding="12,9">视频剪辑</Button>
+     </StackPanel></Viewbox>
+     <Viewbox Margin="0,0,8,0" StretchDirection="DownOnly" HorizontalAlignment="Left"><StackPanel>
+      <TextBlock FontSize="21" FontWeight="Bold">屏幕录制</TextBlock>
+      <TextBlock Foreground="#637489" Margin="0,4,0,0">选择录制范围、声音和保存位置</TextBlock>
+     </StackPanel></Viewbox>
+    </Grid>
+    <Border Style="{StaticResource card}">
+     <StackPanel>
+      <TextBlock Style="{StaticResource head}">录制范围</TextBlock>
+      <DockPanel>
+       <Button DockPanel.Dock="Right" Click="MoreAreas" x:Name="ExtraArea" Margin="5,0,0,0" Padding="10,6">范围 ▾</Button>
+       <Button DockPanel.Dock="Right" Click="Select" x:Name="Region" Margin="8,0,0,0" Padding="15,6">框选区域</Button>
+       <ComboBox x:Name="Screen" MinHeight="32"/>
+      </DockPanel>
+      <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+       <CheckBox Margin="0,6,19,6" x:Name="Pointer" IsChecked="True">显示鼠标</CheckBox>
+       <CheckBox Margin="0,6,19,6" x:Name="Halo">点击光圈</CheckBox>
+       <CheckBox Margin="0,6,19,6" x:Name="Webcam" Checked="Cameras" Unchecked="Cameras">摄像头画中画</CheckBox>
+      </StackPanel>
+      <DockPanel x:Name="CameraRow" Visibility="Collapsed" Margin="0,4,0,0">
+       <Button DockPanel.Dock="Right" Click="Cameras" Padding="10,4" Margin="6,0,0,0">刷新摄像头</Button>
+       <ComboBox x:Name="Camera" MinHeight="30"/>
+      </DockPanel>
+     </StackPanel>
+    </Border>
+    <Border Style="{StaticResource card}">
+     <StackPanel>
+      <DockPanel>
+       <TextBlock Style="{StaticResource head}" Width="140">保存格式</TextBlock>
+       <TextBlock Style="{StaticResource head}" Width="146">帧率</TextBlock>
+       <TextBlock Style="{StaticResource head}">画质</TextBlock>
+      </DockPanel>
+      <DockPanel>
+       <ComboBox x:Name="Format" Width="130" MinHeight="32" SelectedIndex="0" Margin="0,0,10,0">
+        <ComboBoxItem>MP4</ComboBoxItem><ComboBoxItem>WMV</ComboBoxItem><ComboBoxItem>MP3 · 纯音频</ComboBoxItem>
+       </ComboBox>
+       <ComboBox x:Name="Rate" Width="136" MinHeight="32" SelectedIndex="2" Margin="0,0,10,0">
+        <ComboBoxItem>15 fps</ComboBoxItem><ComboBoxItem>24 fps</ComboBoxItem><ComboBoxItem>30 fps</ComboBoxItem><ComboBoxItem>60 fps</ComboBoxItem><ComboBoxItem>5 fps</ComboBoxItem><ComboBoxItem>10 fps</ComboBoxItem><ComboBoxItem>20 fps</ComboBoxItem><ComboBoxItem>25 fps</ComboBoxItem>
+       </ComboBox>
+       <ComboBox x:Name="Quality" MinHeight="32" SelectedIndex="1">
+        <ComboBoxItem>精细 · 大文件</ComboBoxItem><ComboBoxItem>高清 · 推荐</ComboBoxItem><ComboBoxItem>节省空间</ComboBoxItem><ComboBoxItem>超高画质</ComboBoxItem><ComboBoxItem>极小文件</ComboBoxItem>
+       </ComboBox>
+      </DockPanel>
+      <DockPanel Margin="0,8,0,0">
+       <CheckBox Margin="0,6,19,6" x:Name="Speaker">扬声器</CheckBox>
+       <CheckBox Margin="0,6,19,6" x:Name="Mic">麦克风</CheckBox>
+       <Button DockPanel.Dock="Right" Padding="10,4" Click="ChooseSound">选择设备</Button>
+       <TextBlock x:Name="SoundHint" TextTrimming="CharacterEllipsis" Foreground="#637489" VerticalAlignment="Center">使用系统默认音频设备</TextBlock>
+      </DockPanel>
+      <UniformGrid Columns="2" Margin="0,7,0,0" x:Name="DevicesRow" Visibility="Collapsed">
+       <ComboBox x:Name="Playback" ToolTip="扬声器所用播放设备" Margin="0,0,4,0" MinHeight="29" />
+       <ComboBox x:Name="InputDevice" ToolTip="麦克风所用录音设备" Margin="4,0,0,0" MinHeight="29" />
+      </UniformGrid>
+     </StackPanel>
+    </Border>
+    <Border Style="{StaticResource card}">
+     <StackPanel>
+      <DockPanel>
+       <TextBlock VerticalAlignment="Center" Width="108">延迟或开始时间</TextBlock>
+       <TextBox x:Name="Delay" Width="97" MinHeight="30" Text="3" VerticalContentAlignment="Center"/>
+       <TextBlock VerticalAlignment="Center" Width="119" Margin="33,0,0,0">时长或结束时间</TextBlock>
+       <TextBox x:Name="Duration" MinHeight="30" Text="0" VerticalContentAlignment="Center"/>
+      </DockPanel>
+      <DockPanel Margin="0,5,0,0">
+       <Button Click="TimerSettings" DockPanel.Dock="Right" Padding="10,4" Margin="4,0,0,0">定时录制…</Button>
+       <TextBlock x:Name="TimerHint" Foreground="#637489" VerticalAlignment="Center" TextWrapping="Wrap" Text="可填秒数或 24 小时时刻。时长为 0 时手动停止。" />
+      </DockPanel>
+      <DockPanel Margin="0,12,0,0">
+       <Button DockPanel.Dock="Right" Click="Browse" Padding="12,5" Margin="7,0,0,0">浏览</Button>
+       <TextBox x:Name="Output" VerticalContentAlignment="Center" MinHeight="31"/>
+      </DockPanel>
+     </StackPanel>
+    </Border>
+    <DockPanel Margin="2,0,0,8">
+     <Button x:Name="KeyOptions" DockPanel.Dock="Right" Click="ChooseKeys" Padding="9,3" Margin="6,0,0,0" VerticalAlignment="Center" ToolTip="录制快捷键方案">快捷键</Button>
+     <TextBlock x:Name="Info" Foreground="#526478" TextWrapping="Wrap" VerticalAlignment="Center" Margin="1,1,0,1">暂停与继续按 Ctrl + Alt + F8，停止按 Ctrl + Alt + F9</TextBlock>
+    </DockPanel>
+    <DockPanel Margin="0,0,0,17">
+     <Button DockPanel.Dock="Left" Click="ShowPreferences" Padding="12,8" Margin="0,0,7,0">录制选项</Button>
+     <Button DockPanel.Dock="Left" Click="ShowFolder" Padding="12,8" Margin="0,0,8,0">打开文件夹</Button>
+     <Button DockPanel.Dock="Left" x:Name="Last" Visibility="Collapsed" Click="RecentActions" Padding="12,8" Margin="0,0,8,0">上次录制 ▾</Button>
+     <Button x:Name="Go" Tag="primary" Click="Start" FontWeight="SemiBold" Padding="18,9">●　开始录制</Button>
+    </DockPanel>
+   </StackPanel>
+  </ScrollViewer>
+  <DockPanel x:Name="Bar" Margin="12,10" Visibility="Collapsed">
+   <Button DockPanel.Dock="Right" x:Name="Stop" Click="StopClick" Width="80" Padding="8,7" Tag="primary" ToolTip="Ctrl + Alt + F9">停止</Button>
+   <Button DockPanel.Dock="Right" x:Name="Pause" Click="PauseClick" Width="72" Padding="8,7" Margin="8,0" ToolTip="Ctrl + Alt + F8">暂停</Button>
+   <Button DockPanel.Dock="Right" x:Name="ZoomToggle" Click="ZoomClick" Width="58" Padding="6,7" Margin="5,0,0,0" ToolTip="在光标处标记放大区间，保存时合成">放大</Button>
+   <Button DockPanel.Dock="Right" x:Name="CameraSwitch" Click="CameraMenu" Visibility="Collapsed" Width="64" Padding="4,7" Margin="5,0,0,0" ToolTip="切换画中画、全屏或暂时关闭摄像头">镜头 ▾</Button>
+   <Button DockPanel.Dock="Right" x:Name="Sketch" Click="SketchClick" Width="58" Padding="6,7" Margin="5,0,0,0" ToolTip="在录制区域现场绘制">画笔</Button>
+   <StackPanel VerticalAlignment="Center">
+    <TextBlock x:Name="Elapsed" Foreground="#C44448" FontWeight="Bold" FontSize="15" Text="正在准备"/>
+    <ProgressBar x:Name="Meter" Maximum="1" Height="4" Margin="0,5,5,0" Foreground="#136F63" Background="#E2E8ED"/>
+    <TextBlock x:Name="Warning" Visibility="Collapsed" Text="请将控制条移出画面" Foreground="#B1632F" FontSize="11"/>
+   </StackPanel>
+  </DockPanel>
+  <Border x:Name="FocusCard" Visibility="Collapsed" Margin="8,1,8,8" CornerRadius="9" Background="#142938" Padding="8,4,8,8">
+   <StackPanel>
+    <DockPanel Margin="1,0,0,5">
+     <Border DockPanel.Dock="Left" Background="#23594F" CornerRadius="5" Padding="7,3" VerticalAlignment="Center">
+      <TextBlock x:Name="FocusFactor" Foreground="#91F3D2" FontSize="12" FontWeight="Bold"/>
+     </Border>
+     <Button DockPanel.Dock="Right" x:Name="FocusHide" Click="HideFocus" Padding="7,1" Width="27" Height="25"
+             ToolTip="隐藏预览，保留本段放大" AutomationProperties.Name="隐藏预览，保留本段放大" Content="×" FontSize="14"/>
+     <TextBlock DockPanel.Dock="Right" x:Name="FocusDetail" Foreground="#B7CBD7" FontSize="11" VerticalAlignment="Center" Margin="6,0,10,0"/>
+     <TextBlock Text="放大取景" Foreground="White" FontWeight="SemiBold" FontSize="12" Margin="8,0,0,0"
+                VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+    </DockPanel>
+    <Border Background="#0B1C27" CornerRadius="4" ClipToBounds="True">
+     <Image x:Name="ZoomFrame" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" Height="156"
+            ToolTip="放大后的桌面范围，过渡动画和摄像头在成片中显示"/>
+    </Border>
+   </StackPanel>
+  </Border>
+ </StackPanel>
+</Window>

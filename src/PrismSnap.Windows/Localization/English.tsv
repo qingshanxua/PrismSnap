@@ -1,0 +1,2730 @@
+选色…	Pick color…
+每次捕捉后清空延迟	Clear delay after capture
+显示倒计时	Show countdown
+框选时显示放大镜	Show selection loupe
+细参考线	Thin guides
+捕捉声音	Play sound
+全屏仅截鼠标所在屏幕	Full screen captures only the monitor under the pointer
+跟随显示器 DPI	Match display DPI
+默认	Default
+海盐蓝	Sea blue
+银灰	Silver
+暖黄	Warm yellow
+自选颜色	Custom
+隐藏到托盘	Hide to tray
+退出程序	Quit
+打开到编辑器	Edit
+全屏浏览	Full screen
+贴到屏幕	Pin to screen
+原色	Original
+捕捉细节	Capture options
+捕捉与显示	Capture and display
+图像分辨率	Image DPI
+滚动等待	Scroll delay
+毫秒    范围 25 至 5000	ms    25 – 5000
+悬浮栏外观	Floating toolbar
+缩放比例	Scale
+%    范围 70 至 200	%    70 – 200
+颜色方案	Theme
+面板颜色	Panel color
+关闭时	When closing
+拖入文件	Dropped files
+按天重置编号	Reset numbering daily
+按日期分目录	Daily subfolder
+文件名	File names
+文件名与连续编号	File names and numbering
+当前模板	Pattern
+预览	Preview
+开始编号	Starting number
+重置	Reset
+常用模板	Saved patterns
+使用	Use
+添加当前	Add current
+替换	Replace
+移除	Remove
+上移	Up
+下移	Down
+阴影	Shadow
+图外标题…	Caption…
+边缘与水印…	Edges & watermark…
+自动标注	Auto annotate
+组合效果	Combined effects
+图内文字	Text overlay
+标题内容	Caption
+位置	Position
+字号	Size
+颜色	Color
+时间戳	Timestamp
+在「保存与输出」中启用日期和时间。	Enable date and time under Save & output.
+格式	Format
+输出前显示预览	Review before export
+保存后打开目录	Open folder after saving
+先编辑，再点完成输出到指定目标	Edit first, then choose Finish to send
+保存后通知	Notify on save
+文件使用灰度	Grayscale file
+保存后打开外部编辑器	Open in external editor
+显示工作区栏	Show workspaces
+移动后切换工作区	Switch after moving
+标题显示完整路径	Full path in title
+双击关闭标签	Double-click to close tab
+覆盖前确认	Confirm overwrite
+记住近期文件	Recent files
+透明棋盘格	Transparency grid
+暗化选区外部	Dim outside selection
+滚轮缩放	Wheel zoom
+选择 / 移动	Select / Move
+矩形选区	Rectangular selection
+裁剪	Crop
+箭头	Arrow
+画笔	Pen
+矩形	Box
+椭圆	Oval
+文字	Text
+步骤	Step
+马赛克	Pixelate
+模糊	Blur
+高亮	Highlight
+对话框	Callout
+使用经典单键 D / T / G / O / B / E / X	Classic keys D / T / G / O / B / E / X
+截图进入编辑器时打开绘图窗口	Open Draw for new captures
+显示按钮名称	Button labels
+锁定工具栏位置	Lock toolbar
+取消选区或工具	Clear selection or tool
+关闭编辑器	Close editor
+关闭当前标签	Close current tab
+最小化	Minimize
+保留标签	Keep tab
+标签下方	Below tabs
+标签上方	Above tabs
+编辑器底部	Bottom
+编辑器	Editor
+编辑器与工作区	Editor and workspaces
+编辑器工具	Editor tools
+绘图默认工具	Initial tool
+工具栏	Toolbar
+按 Esc 时	Esc action
+保存后	After saving
+活动标签	Active tab
+工作台背景	Canvas
+输出流程	Output workflow
+输出颜色	Output colors
+棱镜截图	PrismSnap
+默认工作区	Default
+工作区	Workspace
+矩形区域	Region
+窗口 / 对象	Window / Object
+活动窗口	Active window
+全部屏幕	All screens
+全部屏幕（仅本次）	All monitors once
+全屏（仅当前屏幕）	Full screen (current monitor)
+当前屏幕	Current screen
+滚动长截图	Scrolling capture
+自由手绘	Freehand
+固定尺寸	Fixed size
+多窗口 / 菜单	Multi-window
+上次区域	Repeat area
+提取文字	Extract text
+截图贴屏	Capture & pin
+屏幕录制	Screen recorder
+视频编辑	Video editor
+图片编辑器	Image editor
+屏幕取色	Color picker
+放大镜	Magnifier
+标尺	Ruler
+量角器	Protractor
+十字线	Crosshair
+屏幕聚焦	Screen focus
+连续定时截图	Auto capture
+停止自动截图	Stop auto capture
+暂停或恢复自动截图	Pause or resume auto capture
+激活悬浮栏	Show toolbar
+从剪贴板导入	From clipboard
+打开图片	Open image
+新建图片	New image
+扫描仪获取	Scan
+生成 PDF	Create PDF
+拼接图片	Combine images
+上次使用的目录	Last folder
+绘图窗口	Draw
+剪贴板	Clipboard
+自动保存	Auto save
+另存为	Save as
+文字识别	OCR
+打印	Print
+邮件草稿	Email draft
+FTP 上传	Upload via FTP
+外部编辑器	External editor
+棱镜截图  ·  PrismSnap	PrismSnap
+显示悬浮栏	Show toolbar
+屏幕工具	Screen tools
+恢复所有贴图	Restore all pins
+重新设置自动截图…	Set up auto capture…
+暂停 / 恢复自动截图	Pause / Resume auto capture
+继续自动截图	Resume auto capture
+暂停自动截图	Pause auto capture
+停止连续截图	Stop captures
+设置	Settings
+退出棱镜截图	Quit PrismSnap
+截图已复制	Image copied
+取消截图	Cancel capture
+添加图外标题	Add image caption
+下次沿用此标题	Reuse caption next time
+仅添加页眉。可从标题选项恢复正文。	Header only. Turn the caption on in Options.
+Enter 换行     Ctrl+Enter 确认     Esc 跳过本次标题	Enter for a new line   Ctrl+Enter to apply   Esc to skip
+标题选项…	Options…
+跳过	Skip
+添加标题	Add caption
+更新标题	Update caption
+图像标题	Image caption
+添加标题与水印	Caption and watermark
+图外标题	Caption
+边缘与图片水印	Edges & image watermark
+效果预览	Effect preview
+请填写页眉或标题。	Enter a header or caption.
+按比例预览	Scaled preview
+相对宽度	Relative width
+左	Left
+上	Top
+右	Right
+下	Bottom
+页眉和标题	Header and caption
+页眉	Header
+日期	Date
+时间	Time
+计算机名	Computer
+用户名	User
+标题	Title
+只添加页眉，捕捉后跳过标题输入	Header only, skip caption input after capture
+放置位置	Placement
+图像上方	Above image
+图像下方	Below image
+文字对齐	Alignment
+左对齐	Left aligned
+居中	Center
+右对齐	Right aligned
+字体与样式	Font and style
+字体	Font
+粗体	Bold
+斜体	Italic
+下划线	Underline
+删除线	Strikethrough
+内间距	Padding
+边框	Frame
+分隔线	Divider
+无	None
+边框宽度	Line width
+文字颜色	Text color
+底色	Fill
+边框颜色	Frame color
+添加图片水印	Add image watermark
+浏览…	Browse…
+选择水印图片	Select watermark
+边缘处理	Edge effects
+撕边	Torn edge
+撕裂深度	Tear depth
+渐隐	Fade
+渐隐深度	Fade depth
+增加外边框	Outer frame
+阴影与背景	Shadow & background
+添加投影	Drop shadow
+保留透明背景	Keep transparency
+水平偏移	Horizontal
+垂直偏移	Vertical
+柔化半径	Blur radius
+阴影浓度	Shadow opacity
+阴影颜色	Shadow color
+背景色	Background
+图片水印	Image watermark
+图像	Image
+左上	Top left
+中上	Top center
+右上	Top right
+左中	Center left
+正中	Center
+右中	Center right
+左下	Bottom left
+中下	Bottom center
+右下	Bottom right
+自由位置	Custom position
+不透明度	Opacity
+边距	Margin
+捕捉完成后自动添加	Apply after capture
+保存样式	Save style
+应用	Apply
+取消	Cancel
+棱镜截图   ·   PrismSnap	PrismSnap
+设置与快捷键	Settings & hotkeys
+截图	Capture
+更多截图方式	Capture modes
+文件	File
+效果	Effects
+批处理	Batch
+发送到	Send to
+工具	Tools
+录屏	Record
+切换工作区	Switch workspace
+新建画布  Ctrl+N	New canvas  Ctrl+N
+所有标签	All tabs
+复制	Copy
+复制选区或完整图片  Ctrl+C	Copy selection or image  Ctrl+C
+保存	Save
+保存  Ctrl+S	Save  Ctrl+S
+另存为…	Save as…
+格式预览与导出…	Preview & export…
+保存可编辑工程…	Save editable project…
+全部保存	Save all
+同名连续编号保存…	Save numbered series…
+保存选项	Save options
+撤销  Ctrl+Z	Undo  Ctrl+Z
+重做  Ctrl+Y	Redo  Ctrl+Y
+绘图	Draw
+尺寸	Resize
+旋转	Rotate
+调色	Color
+水印	Watermark
+边缘	Edges
+识别文字	OCR
+贴图	Pin
+·  RAW 只读	·  Read-only RAW
+—   棱镜截图	—   PrismSnap
+关闭标签	Close tab
+开始	Start
+已复制到剪贴板	Copied to clipboard
+打开图片或工程	Open image or project
+剪贴板里还没有图片。	No image on the clipboard.
+确认覆盖	Confirm overwrite
+已导出副本	Copy exported
+关闭图片	Close image
+移动标签	Move tab
+输入已有或新的工作区名称	Enter an existing or new workspace name
+张	images
+新建工作区…	New workspace…
+新建工作区	New workspace
+工作区名称	Workspace name
+工作区选项…	Workspace options…
+重命名工作区…	Rename workspace…
+更改工作区文件夹…	Change workspace folder…
+移动当前标签…	Move current tab…
+复制当前标签到	Copy current tab to
+移动所有标签到	Move all tabs to
+复制所有标签到	Copy all tabs to
+移除空工作区	Remove empty workspace
+请先移走此工作区的标签，并保留至少一个工作区。	Move all tabs out first and keep at least one workspace.
+复制到新标签	Duplicate in new tab
+第一个标签	First tab
+上一个标签	Previous tab
+下一个标签	Next tab
+最后一个标签	Last tab
+关闭左侧标签	Close tabs to the left
+关闭右侧标签	Close tabs to the right
+关闭已保存标签	Close saved tabs
+关闭工作区所有标签	Close all tabs in workspace
+重命名	Rename
+新标签名	New tab name
+新文件名（保留原扩展名）	New file name (keep extension)
+请使用有效的文件名。	Enter a valid file name.
+移到回收站	Move to Recycle Bin
+最近打开	Recent files
+全部打开	Open all
+清空最近记录	Clear recent files
+移到回收站…	Move to Recycle Bin…
+打开图片或工程…	Open image or project…
+新建空白画布…	New canvas…
+从剪贴板新建	From clipboard
+扫描仪获取…	Scan…
+格式预览与导出副本…	Preview & export a copy…
+保存选区…	Save selection…
+保存工作区所有更改	Save all workspace changes
+打开保存目录	Open output folder
+打开上次使用的目录	Open last folder
+打开文件所在位置	Show file in folder
+图片与文件属性…	Image and file properties…
+打印…	Print…
+重命名…	Rename…
+关闭当前图片	Close image
+设置与快捷键…	Settings & hotkeys…
+绘图…	Draw…
+撤销	Undo
+重做	Redo
+剪切	Cut
+删除	Delete
+裁剪选区	Crop to selection
+调整尺寸…	Resize…
+画布大小…	Canvas size…
+按边扩展画布…	Extend canvas…
+顺时针旋转	Rotate clockwise
+逆时针旋转	Rotate counterclockwise
+任意角度旋转…	Rotate by angle…
+左右翻转	Flip horizontally
+上下翻转	Flip vertically
+插入图片…	Insert image…
+从剪贴板插入图层	Paste as layer
+合并标注	Flatten annotations
+选区统计	Selection statistics
+全屏预览	Full-screen preview
+亮度与颜色…	Brightness & color…
+自动对比度	Auto contrast
+调整光照…	Lighting…
+减少颜色…	Reduce colors…
+锐化与 USM…	Sharpen & USM…
+柔化与模糊…	Soften & blur…
+灰度	Grayscale
+黑白二值	Black and white
+反色	Invert colors
+旧照片	Sepia
+素描	Sketch
+油画	Oil paint
+预设颜色…	Color presets…
+仿制图章…	Clone stamp…
+背景透明…	Transparency…
+聚光灯设置…	Spotlight settings…
+聚光	Spotlight
+自定义边框和阴影…	Custom frame and shadow…
+倒影…	Reflection…
+渐隐边缘	Fade edges
+边缘与图片水印…	Edges & watermark…
+可编辑水印…	Editable watermark…
+简易标题…	Quick caption…
+日期时间戳 · 预设样式	Timestamp · Preset
+可编辑时间戳	Editable timestamp
+拼接多张图片…	Combine images…
+网格拼图…	Contact sheet…
+生成多页 PDF…	Create multi-page PDF…
+创建多页 TIFF…	Multi-page TIFF…
+批量打印…	Batch print…
+批量转换与编号…	Convert & number…
+扫描与整理…	Scan & organize…
+选区与形状	Selection & shapes
+平移与滚动	Pan / Scroll
+椭圆选区	Oval selection
+圆角矩形选区	Rounded rectangle selection
+逐点多边形	Polygon
+精确位置与大小…	Exact position & size…
+全部选择	Select all
+反向选择	Invert selection
+取消选择	Deselect
+使用画笔色填充	Fill with pen color
+单独保存选区…	Save selection separately…
+插入或移除长条	Insert or remove strip
+移除水平长条…	Remove horizontal strip…
+移除垂直长条…	Remove vertical strip…
+插入水平长条…	Insert horizontal strip…
+插入垂直长条…	Insert vertical strip…
+缩放与视图	Zoom & view
+适合窗口	Fit to window
+适合宽度	Fit width
+放大选区	Zoom to selection
+实际像素	Actual pixels
+放大	Zoom in
+缩小	Zoom out
+请先在图中框选要保存的范围。	Select an area to save first.
+保存选区	Save selection
+_选区	_selection
+· 副本	· Copy
+重命名工作区	Rename workspace
+新的工作区名称	New workspace name
+工作区名称已存在。	This workspace name already exists.
+选择此工作区的文件夹	Choose a folder for this workspace
+新的工作区…	New workspace…
+新的工作区	New workspace
+名称	Name
+移动当前标签到这里	Move current tab here
+复制当前标签到这里	Copy current tab here
+移动所有标签到这里	Move all tabs here
+复制所有标签到这里	Copy all tabs here
+移动到工作区	Move to workspace
+复制到工作区	Copy to workspace
+关闭其他标签	Close other tabs
+‹  上一张	‹  Previous
+下一张  ›	Next  ›
+适应	Fit
+属性  I	Details  I
+退出	Exit
+显示棱镜截图	Show PrismSnap
+悬浮栏位置	Toolbar position
+左上角	Top left
+右上角	Top right
+左下角	Bottom left
+右下角	Bottom right
+顶部居中	Top center
+恢复初始位置	Reset position
+靠近顶部自动收起	Auto-hide at top
+立即收起到顶部	Collapse to top
+悬浮栏配色	Toolbar color
+自选颜色…	Custom color…
+打开图片编辑器	Open editor
+新建图片…	New image…
+打开文件…	Open file…
+录屏与剪辑	Record & edit
+拼接图片…	Combine images…
+保持置顶	Always on top
+紧凑模式	Compact mode
+使用帮助	Help
+关于棱镜截图	About PrismSnap
+最近打开的文件	Recent files
+清空记录	Clear history
+包含鼠标指针	Include pointer
+同时复制	Also copy
+同时保存	Also save
+自动添加图外标题	Auto caption
+自动处理边缘与水印	Auto edges & watermark
+自动加日期时间	Auto timestamp
+输出前预览	Review before output
+先编辑后输出	Edit first
+设置图外标题…	Caption settings…
+设置边缘与水印…	Edges & watermark…
+输出设置…	Output settings…
+捕捉与输出选项	Capture & output
+屏幕捕捉、图片标注与视频制作	Screen capture, annotation and video editing
+关于	About
+打开程序目录	Open app folder
+关闭	Close
+显示阴影	Show shadow
+打开录屏时隐藏悬浮栏	Hide toolbar while recording
+双击标志收起到顶部	Double-click logo to collapse
+与悬浮栏同宽	Match toolbar width
+按 W 打开文件位置后最小化	Minimize after showing file with W
+在菜单栏显示截图按钮	Show capture on menu bar
+突出显示当前标签	Highlight active tab
+拖动选区图像，Alt 仅移框	Drag pixels, Alt for selection only
+允许右键拖动标签到工作区	Right-drag tabs to workspaces
+关闭时提示保存更改	Confirm unsaved changes
+Alt 关闭标签时丢弃未存更改	Alt+Close discards edits
+仅限四角	Corners only
+四角及四边	Corners and edges
+图像边缘显示画布手柄	Show canvas handles
+允许 5 × 5 像素及更小的选区	Allow regions of 5 × 5 px or smaller
+个	items
+将鼠标移至色条上方以重新展开。	Move the pointer over the strip to expand.
+隐藏后的提示条	Auto-hide strip
+请检查提示条颜色。	Check the strip color.
+重置提示条	Reset strip
+交互	Interaction
+悬浮栏与收起提示条	Floating toolbar and strip
+宽度	Width
+高度	Height
+展开延迟	Reveal delay
+毫秒	ms
+提示条颜色	Strip color
+工作区与选择	Workspaces and selection
+常用工作区	Workspaces
+选区手柄	Handles
+关闭保存提示会直接丢弃未保存的更改。	Turning off confirmation discards unsaved changes.
+固定区域	Fixed region
+固定区域大小	Fixed region size
+添加	Add
+更新所选	Update selected
+恢复预设	Reset presets
+确定	OK
+重置尺寸	Reset size
+未找到帮助文件	Help file missing
+当前快捷键	Active hotkeys
+棱镜截图帮助	PrismSnap Help
+使用手册	User guide
+搜索	Search
+未找到主题	No topics found
+请缩短检索文字。	Try fewer keywords.
+棱镜工程（保留标注）	PrismSnap project (editable)
+格式转换超时	Conversion timed out
+格式转换失败。	Conversion failed.
+不支持该扩展名	Unsupported extension
+画布过大或尺寸无效，请缩小尺寸或分批处理。	Canvas too large or invalid. Use a smaller size or process in batches.
+请在 Windows 语言选项中安装相应的光学字符识别语言包。	Install an OCR language pack in Windows language settings.
+正在识别…	Recognizing…
+本机离线识别	Offline OCR
+未识别到文字	No text found
+识别失败	Recognition failed
+合并为一行	Join lines
+导出 TXT	Export TXT
+复制文字	Copy text
+已复制	Copied
+·   棱镜截图	·   PrismSnap
+系统默认语言	System default
+重新识别会替换手动修改的文本，是否继续？	Replace your manual changes with new OCR results?
+自动拉直并识别	Straighten and read
+逆时针旋转 90°	Rotate left 90°
+顺时针旋转 90°	Rotate right 90°
+修正亮度并识别	Correct brightness and read
+去除白边并识别	Trim margins and read
+恢复原图并识别	Restore original and read
+左右排列	Side by side
+上下排列	Stacked
+刷新已安装的识别语言	Refresh OCR languages
+将当前图片送到编辑器	Send current image to editor
+新内容	New content
+文字识别   ·   棱镜截图	OCR   ·   PrismSnap
+重新识别	Read again
+原图处理	Image tools
+旋转、校正、显示方式和语言	Rotate, adjust, layout and language
+安装语言…	Install language…
+输入要查找的内容，Enter 下一处，Shift + Enter 上一处	Find text. Enter for next, Shift+Enter for previous.
+区分大小写	Match case
+查找	Find
+上一处	Previous
+下一处	Next
+字体…	Font…
+恢复原文	Restore text
+导出 TXT…	Export TXT…
+复制所选	Copy selection
+复制全文	Copy all
+保留原始换行	Keep line breaks
+识别后自动复制	Auto copy
+显示行号与列号	Line & column
+原图	Original
+识别结果	Result
+可直接编辑	Editable
+没有匹配项	No matches
+已找到匹配文字	Match found
+请选中要复制的文字	Select some text to copy
+没有可复制的文字	No text to copy
+已保存	Saved
+正在本机识别…	Reading on this device…
+未找到文字	No text found
+识别完成	Done
+截图包含鼠标指针	Include pointer
+悬浮栏始终置顶	Always on top
+紧凑图标模式	Compact icons
+贴顶自动收起	Auto-hide at top
+登录 Windows 时启动	Start at sign-in
+启动时隐藏到托盘	Start in tray
+截取方式	Capture
+截图延迟	Delay
+秒   ·   0 至 60	s   ·   0 – 60
+鼠标	Mouse
+悬浮栏	Toolbar
+快捷按钮	Quick actions
+同时复制到剪贴板	Also copy to clipboard
+同时保存文件	Also save file
+添加日期和时间	Add date & time
+保存带标注的图片时，另存一份可编辑工程	Save an editable project alongside annotated images
+投影	Drop shadow
+边缘渐隐	Faded edges
+常规与悬浮栏	General
+截图输出	Capture output
+偏好设置	Preferences
+选择截图保存目录	Choose a capture folder
+输出到	Send to
+附加操作	Also
+保存目录	Folder
+图片格式	Format
+JPEG 质量	JPEG quality
+文件名模板	File pattern
+文字水印	Text watermark
+边缘效果	Edge effect
+工程副本	Project copy
+保存与输出	Save & output
+全局快捷键	Global shortcuts
+点击输入框后按组合键，按退格键清空。	Focus a box and press the keys. Backspace clears the binding.
+不可用	Unavailable
+经典 PrtSc 组合	Classic PrtSc
+恢复默认	Defaults
+全部清空	Clear all
+经典预设会替换七项捕捉键。系统或其他程序可能已使用 PrtSc。	Classic replaces seven bindings. PrtSc may be in use.
+本次运行使用	In this session
+清空	Clear
+快捷键	Hotkeys
+另存为时默认显示保存前后对比	Compare original and output in Save As
+在导出预览中按住 Alt 查看后方内容	Hold Alt to see behind export preview
+剪贴板与 Office 输出转换为 256 色	Limit clipboard and Office to 256 colors
+显示正在保存提示	Show save progress
+格式与分享	Sharing
+默认格式设置也适用于自动保存。可在编辑器中按 Ctrl+Shift+E 预览。	Auto save also uses these defaults. Press Ctrl+Shift+E in the editor to preview.
+预览示例并设置格式…	Preview and set format…
+示例	Example
+管理外部编辑器…	External editors…
+FTP 连接设置…	FTP settings…
+FTP 密码只在当前对话框使用。邮件操作只创建本地草稿。	FTP credentials last for this dialog only. Email creates local drafts.
+输出到打印机时直接提交 1 份到默认打印机	Print one copy directly to the default printer
+常规保存和自动保存 PDF 时套用默认页面设置	Use page defaults for PDF export and auto save
+打印与 PDF	Print & PDF
+仅作用于截图的打印输出。文件菜单中的打印始终显示预览。	Only applies to capture output. File › Print always displays a preview.
+打印页面设置…	Print setup…
+选择系统默认打印机…	Default printer…
+PDF 页面	PDF pages
+原尺寸模式保留各页像素。也可选择 A4、A5、Letter 或长图分页。	Use original size, A4, A5, Letter or split tall images.
+PDF 页面设置…	PDF setup…
+通过预览中的保存按钮单独确认页面设置。	Use Save in the preview to confirm page settings.
+恢复“	Restore “
+重置本页	Reset page
+本页已重置，等待应用	Page reset. Apply to save.
+请填写完整目录和文件名模板。	Enter an absolute folder path and file pattern.
+多个操作使用了相同的快捷键。	More than one action uses the same hotkey.
+测试模式禁止更改开机设置。	Startup settings are locked during tests.
+已应用	Applied
+设置和退出	Settings and quit
+无延迟	No delay
+秒	s
+设置截图延迟	Capture delay
+选择截图去向	Output destination
+区域截图	Region
+所有截取方式	All capture modes
+窗口	Window
+全屏	Screen
+单屏	Monitor
+手绘	Freehand
+定宽	Fixed
+多窗	Multiple
+活动	Active
+长截图	Scroll
+识文字	OCR
+重复	Repeat
+打开	Open
+新建	New
+粘贴	Paste
+定时	Timer
+取色	Color
+聚焦	Focus
+扫描	Scan
+拼图	Combine
+目录	Folder
+剪辑	Video
+更多工具	More tools
+连续定时截图…	Auto capture…
+管理固定尺寸…	Manage fixed sizes…
+固定尺寸和延迟…	Size and delay…
+捕捉后清零	Reset after capture
+视频剪辑与转换…	Edit and convert video…
+图片拼接与 PDF…	Combine images and PDF…
+从剪贴板贴图	Pin from clipboard
+贴图选项…	Pin options…
+排列所有贴图	Arrange pins
+移动  ·  M	Move · M
+画笔  ·  P	Pen · P
+箭头  ·  A	Arrow · A
+步骤  ·  N	Step · N
+撤销  ·  Ctrl + Z	Undo · Ctrl+Z
+复制  ·  Ctrl + C	Copy · Ctrl+C
+更多操作  ·  右键	More · Right-click
+关闭  ·  Esc	Close · Esc
+滚轮缩放   ·   右键更多	Wheel to zoom · Right-click for actions
+点击选择   ·   拖动调整   ·   F2 编辑文字	Click to select · Drag to adjust · F2 to edit
+绘图中   ·   Esc 返回移动	Drawing · Esc to move
+贴图文字	Pin text
+添加文字	Add text
+确认修改	Apply changes
+已复制图像	Image copied
+缩放已锁定	Zoom locked
+缩放已解锁	Zoom unlocked
+发送到编辑器	Send to editor
+全部发送到编辑器	Send all to editor
+复制图像	Copy image
+贴图标注	Annotate pin
+移动	Move
+步骤编号	Step number
+文字框	Text box
+笔触样式	Stroke
+朱红	Red
+松绿	Pine
+琥珀	Amber
+靛蓝	Indigo
+墨黑	Black
+适合屏幕	Fit screen
+重置画布	Reset canvas
+Ctrl+拖动边缘调整	Ctrl+drag edge to resize
+Ctrl+滚轮	Ctrl+wheel
+关闭贴图	Close pin
+输入此窗口的标题	Enter a window title
+剪贴板没有图片或文字。	No text or image on the clipboard.
+锁定缩放	Lock zoom
+显示缩放比例	Show zoom
+显示关闭按钮	Show close button
+关闭前提醒保存改动	Prompt before closing edits
+关闭全部时确认	Confirm close all
+靠近顶部后自动收起	Auto-hide at top
+自动贴顶排列	Arrange at top
+直接进入绘图	Start in Draw
+白色边框	White frame
+虚线	Dashed
+平头荧光笔	Flat marker
+文字框阴影	Text shadow
+屏幕贴图	Screen pin
+窗口标题	Window title
+移动模式的快捷动作	Shortcuts in Move mode
+双击	Double-click
+空格	Space
+新标注样式	New annotations
+在贴图内按 Ctrl 拖动画笔，按 Ctrl 拖动边缘调整画布。	Ctrl+drag to draw or drag an edge with Ctrl to resize the canvas.
+贴图选项	Pin options
+请先选择需要打印的图片。	Select images to print.
+单页过大，请选择 A4 或 Letter 纸张分页。	Page too large. Split onto A4 or Letter sheets.
+边距太大，请减少边距或增大纸张。	Reduce margins or use larger paper.
+PDF 页面设置	PDF page setup
+打印预览	Print preview
+上一页  Page Up	Previous  Page Up
+下一页  Page Down	Next  Page Down
+适合页面	Fit page
+长图分页  ·  适合宽度	Tall image · Fit width
+整图缩放  ·  每张一页	One image per page
+宽图分页  ·  适合高度	Wide image · Fit height
+自动尺寸  ·  不放大小图	Auto · No enlargement
+指定打印尺寸	Set print size
+按图像尺寸  ·  每图一页	Original size · One per page
+纵向	Portrait
+横向	Landscape
+自动  ·  跟随首张图片	Auto · First image
+无边距	Borderless
+四边分别设置	Individual sides
+在页脚显示页码	Page number in footer
+页面设置	Page setup
+图片布局	Image layout
+纸张	Paper
+方向	Orientation
+页边距	Margins
+加粗	Bold
+灰度输出	Grayscale
+毫米	mm
+厘米	cm
+英寸	in
+左 / 上 / 右 / 下	Left / Top / Right / Bottom
+左侧居中	Center left
+右侧居中	Center right
+底部居中	Bottom center
+页眉左对齐	Header left
+页眉居中	Header center
+页眉右对齐	Header right
+等比	Lock ratio
+PDF 无损	Lossless PDF
+尺寸单位	Size units
+页脚	Footer
+颜色与压缩	Color & compression
+伽马	Gamma
+份数	Copies
+刷新预览	Refresh preview
+已保存为	Saved as
+默认设置。	defaults.
+恢复默认值	Reset defaults
+保存当前设置为默认值	Save current options as defaults
+保存为默认值	Set as default
+保存为 PDF	Save as PDF
+用作 PDF 附件	Use as PDF attachment
+请输入有效的物理尺寸。	Enter a valid physical size.
+伽马范围 0.1 至 5。	Gamma must be 0.1 to 5.
+每张图片保留像素尺寸。页眉、页脚与边距会扩展页面。	Original pixel dimensions. Headers, footers and margins increase the page size.
+长图从上到下连续分页。	Tall images split from top to bottom.
+宽图从左到右连续分页。	Wide images split from left to right.
+指定物理尺寸，最大适配纸面。	Use physical size within page limits.
+每张图片占用一页。	One image per page.
+实际打印时，页面会适配打印机可用区域。	Pages will fit the printable area of the chosen printer.
+份数为 1 至 999。	Choose 1 to 999 copies.
+打印提示	Print notice
+保存全部预览页	Save all preview pages
+保存 PDF	Save PDF
+已提交到默认打印机。	Sent to default printer.
+说明图	Diagram
+多页样例	Multi-page sample
+样例	Sample
+自检	Self-test
+目标目录不存在。	Output folder does not exist.
+正在保存文件…	Saving file…
+已保存到	Saved to
+确认截图	Confirm capture
+输出预览	Review output
+确认输出	Confirm output
+完成  ·	Finish ·
+完成编辑，输出至	Finish and send to
+文件名重复次数过多，请更改编号或输出目录。	Too many name conflicts. Change numbering or destination.
+输出格式不受支持	Unsupported output format
+文件名超过 200 个字符，请缩短模板。	Shorten the pattern to keep names under 200 characters.
+请更换文件名模板或输出目录。	Change the file pattern or output folder.
+常用文件名模板	Saved file patterns
+选择模板后可修改或移动它，确定后应用列表与当前模板。	Select a pattern to edit or reorder. Choose OK to apply.
+自动截图	Auto capture
+设定截取范围、时间和输出方式。开始前可再次框选范围。	Set the area, timing and output. You can select the area again before starting.
+当前屏幕（排除任务栏）	Current monitor (no taskbar)
+窗口或对象	Window or object
+固定尺寸区域	Fixed region
+截取时隐藏悬浮栏和图片编辑器	Hide toolbar and editor during capture
+自动截图输出文件夹	Auto capture folder
+每天建立子文件夹	Daily subfolders
+宽 × 高	Width × Height
+像素	px
+捕捉	Capture
+截取范围	Area
+间隔	Interval
+秒，最低 0.2 秒	s, minimum 0.2
+总张数	Count
+0 表示持续到停止	0 until stopped
+持续时间	Duration
+秒，0 表示不限	s, 0 for no limit
+保存位置	Save to
+按下停止键或在托盘中选择「停止连续截图」可随时结束。	Use the stop hotkey or the tray menu to end capture at any time.
+按计划运行	Run on a schedule
+每周重复	Weekly
+日一二三四五六	SMTWTFS
+结束	End
+每周	Weekdays
+一次计划按日期执行。每周计划可跨过午夜，归属开始日。	One-time schedules use dates. Overnight runs belong to the starting day.
+重复计划的总张数设为 0 后，可持续等待下一次计划。	Set count to zero to wait for the next scheduled window.
+计划	Schedule
+色	colors
+输出灰度图	Grayscale
+4:4:4  完整颜色	4:4:4  Full color
+4:2:2  水平采样	4:2:2  Horizontal
+4:2:0  体积更小	4:2:0  Smaller file
+增强 YUV 转换	Sharp YUV
+无损	Lossless
+使用 PDF 页面设置	Use PDF settings
+JPEG 颜色采样	JPEG sampling
+WebP 编码	WebP encoding
+页面设置…	Page setup…
+新的一天从 1 开始	Start at 1 each day
+加入常用模板	Add pattern
+从列表移除	Remove
+管理…	Manage…
+图片质量	Quality
+1 至 100	1 to 100
+颜色数量	Color count
+模板列表	Patterns
+连续编号起点	Start number
+叠加日期与时间	Overlay date and time
+文字阴影	Text shadow
+时间格式	Time format
+显示控制栏	Show control bar
+在任务栏显示窗口	Show on taskbar
+完成后打开文件夹	Open folder on finish
+截取前显示红色边框	Red border before capture
+运行期间保持屏幕唤醒	Keep screen awake
+正常完成后退出棱镜截图	Quit PrismSnap on completion
+控制	Controls
+暂停 / 继续	Pause / Resume
+停止	Stop
+例如 Ctrl+Alt+End。隐藏控制栏后，仍可从托盘停止。	Example Ctrl+Alt+End. Use the tray menu if the bar is hidden.
+重置此页	Reset page
+开始捕捉	Start capture
+间隔需在 0.2 和 86400 秒之间。	Enter an interval between 0.2 and 86400 seconds.
+请指定完整的输出路径。	Enter the full output path.
+时间格式为 HH:mm:ss。	Use HH:mm:ss.
+请检查起止时间、日期和星期选择，计划需要包含未来时段。	Check dates, times and weekdays. Include a future time range.
+质量	Quality
+编号	Number
+快捷键重复，请换一组。	Hotkey in use. Choose another.
+部分快捷键被占用，请使用控制栏或托盘菜单。	Some hotkeys are taken. Use the control bar or the tray menu.
+选区已离开屏幕，请重新选择。	The region is off screen. Select it again.
+自动截图  ·  棱镜截图	Auto capture · PrismSnap
+准备中	Preparing
+暂停	Pause
+重设	Reset
+继续	Resume
+已暂停	Paused
+应用启动失败。	App failed to start.
+扫描仪已断开，请刷新设备列表。	Scanner disconnected. Refresh the device list.
+未知输出目标。	Unknown output target.
+未知 Office 类型。	Unknown Office format.
+当前已有活动的 Office 实例，跳过后台文档测试。	Active Office session detected. Skipping background test.
+请先在 OneNote 桌面版中打开目标分区。	Open the destination section in desktop OneNote first.
+在 OneNote 当前分区中新建页面并插入图片？如果笔记本已开启同步，图片也会同步。	Insert the image on a new page in the active OneNote section? It will sync if notebook sync is on.
+无效的附件名。	Invalid attachment name.
+未选择页面。	No page selected.
+自检模式下已禁用打印机提交。	Printing is disabled in self-test mode.
+未找到默认打印机。请在系统设置中选择。	Select a default printer in Windows settings.
+打印机未返回可用纸张尺寸。	No usable paper size reported.
+请选择本地快捷方式文件。	Select a local shortcut.
+程序路径不可用。	Program path unavailable.
+该位置有同名快捷方式指向其他程序，请先重命名。	A shortcut with the same name points to a different app. Rename it first.
+棱镜截图 2  ·  截图与录屏	PrismSnap 2 · Screen capture and recording
+移除桌面快捷方式	Remove desktop shortcut
+创建桌面快捷方式	Create desktop shortcut
+移除指向当前程序的桌面快捷方式？	Remove the desktop shortcut for this program?
+圆角矩形	Rounded rectangle
+圆形	Circle
+横跨屏幕	Across screen
+不显示	Hidden
+水平线	Horizontal
+垂直线	Vertical
+半高	Half height
+平滑	Smooth
+底片	Negative
+显示指针	Pointer
+显示操作提示	Show hints
+测量时显示放大镜	Show loupe when measuring
+圆形聚焦	Circle
+矩形聚焦	Rectangle
+阅读模式	Reading mode
+复制测量结果	Copy result
+再次按工具热键时暂停或继续	Repeat hotkey to pause or resume
+启动后点选放大起点	Click to start magnifying
+方向键移动一像素	Move by one pixel with arrows
+放大镜与十字线	Magnifier & crosshair
+放大倍率	Zoom
+倍	×
+镜片外形	Lens shape
+参考线	Guides
+线条颜色	Line color
+聚焦与阅读	Focus & reading
+聚焦方式	Mode
+外围暗度	Dimming
+%    30 至 100	%    30 – 100
+标尺与测量	Ruler & measuring
+单位	Units
+屏幕 PPI	Display PPI
+0 表示跟随系统  ·  D 输入对角线	0 for auto · D for diagonal
+标尺不透明度	Opacity
+%    40 至 100	%    40 – 100
+显示取色窗口	Open color panel
+复制十六进制	Copy hex
+复制 RGB	Copy RGB
+复制十进制	Copy decimal
+复制 HSL	Copy HSL
+使用小写十六进制	Lowercase hex
+取色器	Color picker
+取色后	After picking
+通道顺序	Channel order
+自定义格式	Custom format
+在每个数值前后添加自定义文字，留空即仅输出数值。	Add a prefix and suffix or leave blank for values only.
+十六进制	Hex
+十进制	Decimal
+放大倍率应为 1.5 至 24。	Use a zoom from 1.5 to 24.
+屏幕 PPI 应在 0 至 5000 之间。	Display PPI must be 0 to 5000.
+请选择正确的参考线颜色。	Choose a valid guide color.
+新颜色	New color
+颜色与格式	Color & formats
+复制并关闭	Copy & close
+恢复原色	Restore
+重新取色	Pick again
+截取屏幕，标注重点	Capture and annotate
+拖入图片或工程文件，随时继续编辑。	Drop an image or project here to resume editing.
+新建画布	New canvas
+录制屏幕	Record screen
+录屏与声音	Video and audio
+打开保存目录  ↗	Open folder  ↗
+这里会显示最近打开和保存的图片	Recent images appear here
+名称需要填写且须互不重复。	Enter a unique name for each workspace.
+默认文件夹请填写完整路径，留空则记住上次位置。	Enter a full folder path or leave blank to remember the last folder.
+工作区选项	Workspace options
+按文件位置自动选择工作区	Pick workspace from file location
+常用数量	Visible
+未填写默认文件夹时沿用该工作区最近的位置。调整排序会同时调整数字快捷键。	Blank defaults to the last folder in each workspace. Reordering also changes number shortcuts.
+默认文件夹	Default folder
+选择	Select
+保存设置	Save settings
+手册	Guide
+未识别相机文件扩展名。	Unknown camera file extension.
+请检查原片大小和文件完整性。	Check the size and integrity of the original image.
+原片大于一亿像素，超出画布上限。	Original exceeds the 100 megapixel limit.
+当前原图只有一帧。	This image only has one frame.
+播放原图	Play original
+请填写名称并选择存在的 .exe 文件。	Enter a name and select an existing .exe file.
+画板	Board
+标注	Annotate
+样本	Sample
+选择应用或维护常用编辑器，星标表示默认应用。	Select an editor or manage your list. A star marks the default.
+选择图片编辑器	Select image editor
+从列表中移除“	Remove “
+请先选中一个编辑器。	Select an editor first.
+设为默认	Set as default
+路径	Path
+选择…	Choose…
+更新	Update
+保存列表	Save list
+用选中的程序打开	Open with selected app
+外部程序已移动，请重新选择。	The application moved. Select it again.
+正在编码…	Encoding…
+原始图像	Original image
+记住当前格式的设置	Remember format settings
+文件格式与预览   ·   棱镜截图	File format & preview   ·   PrismSnap
+使用此格式	Use format
+保存文件…	Save file…
+适合	Fit
+导出预览	Export preview
+输出格式	Format
+恢复格式默认值	Reset format
+按住叠加比较	Hold to compare
+按住可在左侧显示压缩后的图像，松手还原	Hold to show the compressed image on the left. Release to restore.
+滚轮缩放  ·  数字键 1–9	Wheel zoom · Keys 1–9
+·  按住 Alt 临时透视	· Hold Alt to peek behind
+空格播放或暂停，左右键查看相邻帧。仅导出编辑画布的当前帧。	Space to play or pause. Arrows change frames. Only the current frame is exported.
+未压缩像素	Raw pixels
+保存前	Before save
+图像质量（100 为无损）	Image quality (100 for lossless)
+颜色数	Colors
+原始颜色	Original colors
+黑白	Bilevel
+调色板抖动	Dither palette
+颜色采样	Sampling
+4:4:4   保留色彩细节	4:4:4   Full color
+4:2:2   水平采样	4:2:2   Horizontal
+4:2:0   减小体积	4:2:0   Smaller
+离散余弦变换	DCT method
+精确整数	Integer (accurate)
+快速整数	Integer (fast)
+浮点	Floating point
+平滑强度	Smoothing
+压缩级别	Compression
+行过滤器	Row filter
+自动	Auto
+光度 / 颜色模式	Photometric mode
+24 位真彩色	24-bit truecolor
+TIFF 压缩	TIFF compression
+不压缩	Uncompressed
+CCITT G3 · 黑白	CCITT G3 · Bilevel
+CCITT G4 · 黑白	CCITT G4 · Bilevel
+图标最大边长 256 像素	Icon size up to 256 px
+编码失败	Encoding failed
+请使用当前格式的文件扩展名。	Use the file extension for this format.
+单页导出请使用新文件名，以便保留源文件的其他页面。	Choose a new file to preserve the other pages.
+请输入服务器域名或 IP 地址和有效端口。	Enter a valid host name or IP address and port.
+远程文件夹含有路径跳转或控制字符。	Remote folder contains path traversal or control characters.
+请填写不含账号、参数和片段的 http 或 https 网址前缀。	Use an HTTP(S) prefix without credentials, query or fragment.
+远程文件名无效。	Invalid remote file name.
+失败，服务器响应码	failed. Server response
+FTP 控制连接提前关闭。	FTP control connection closed early.
+FTP 应答行过长。	FTP reply line too long.
+FTP 服务器应答格式错误。	Malformed FTP reply.
+FTP 多行应答没有结束符。	Unterminated FTP multi-line reply.
+输入包含控制字符或过长。	Input too long or contains control characters.
+被动端口无效。	Invalid passive port.
+该服务器没有启用 IPv6 扩展被动模式。	The server does not support IPv6 extended passive mode.
+被动连接	Passive connection
+FTP 被动模式应答格式错误。	Invalid FTP passive response.
+请填写文件名。	Enter a file name.
+登录信息含控制字符。	Credentials contain control characters.
+连接	Connection
+显式 TLS 升级	Explicit TLS upgrade
+登录	Sign in
+数据协商	Data negotiation
+数据加密	Data encryption
+二进制模式	Binary mode
+创建文件夹	Create folder
+进入远程文件夹	Enter remote folder
+主动模式	Active mode
+打开文件通道	Open data channel
+数据通道与控制通道主机不同。	Data host differs from control host.
+读取目录	List folder
+上传	Upload
+未识别的图片格式。	Unknown image type.
+图片编码没有返回有效数据。	Encoder returned invalid data.
+图像超过编辑画布上限。	Image exceeds canvas limit.
+请使用 PNG、TIFF 等格式另存编辑结果，保留相机原片。	Save as PNG or TIFF to preserve the camera original.
+附件名为空、太长或含有路径字符。	Attachment name is empty, too long or includes a path.
+请选择有效的文件名。	Choose a valid name.
+请至少选择一份附件。	Select at least one attachment.
+请检查附件名称。	Check the attachment name.
+录制文件	Recording
+仅创建草稿，收件人和发送由你在邮件客户端确认。	Draft only. Choose recipients and send from your email client.
+创建邮件草稿	Create email draft
+标注附件副本	Annotate attachment copy
+应用标注	Apply annotations
+格式与质量…	Format & quality…
+附件名	File name
+主题	Subject
+正文	Body
+请保留原文件。	Keep the original file.
+正在写入附件…	Writing attachment…
+在 Outlook 中打开	Open in Outlook
+保存 EML 草稿…	Save EML draft…
+无效的副本文件名。	Invalid copy name.
+FTP 连接设置	FTP settings
+上传图片	Upload image
+本次输入的用户名和密码仅用于当前连接。	Credentials are used only for this connection.
+FTP 与 FTPS	FTP & FTPS
+显式 FTPS	Explicit FTPS
+被动模式	Passive mode
+创建缺失目录	Create missing folders
+复制网址	Copy URL
+打开网页	Open page
+保存本地副本	Keep a copy
+服务器	Server
+端口	Port
+远程文件夹	Remote folder
+密码	Password
+图片名称	Image name
+格式…	Format…
+网址前缀	URL prefix
+完成后	On completion
+测试连接只读取目标文件夹。	The connection test only reads the destination folder.
+确认连接	Confirm connection
+中止	Abort
+正在发送…	Sending…
+正在检查目标文件夹…	Checking destination…
+连接成功，目标文件夹可读。	Connected. Destination is readable.
+上传完成	Upload complete
+上传成功，后续操作未完成。	Uploaded. A follow-up action failed.
+已中止或超时。远程目录可能存在未完整传输的文件。	Cancelled or timed out. A partial file might remain on the server.
+测试连接	Test connection
+确认上传	Upload
+请检查格式、起点或位数。	Check the format, first number and digit count.
+请填写不含路径符号的名称，前后不要留空。	Enter a name without path separators or surrounding spaces.
+请选择完整的输出目录。	Choose an absolute output folder.
+同名文件过多，请更改起始值。	Too many name conflicts. Change the start number.
+多页图片按页连续编号	Number pages consecutively
+让单页标签使用新文件名	Rename single-page tabs
+连续编号保存	Save numbered series
+全部保存 · 同一名称	Save all · Common name
+选择输出目录	Choose folder
+请输入有效的起点和位数。	Enter a valid start and digit count.
+至	to
+统一名称	Base name
+起点	Start
+位数	Digits
+至少添加一张图片。	Add at least one image.
+页面	Page
+上一页  PgUp	Previous  PgUp
+下一页  PgDn	Next  PgDn
+转到页面	Go to page
+选择第几页（1 至	Select a page (1–
+跳到指定页	Jump to a page
+▷ 播放	▷ Play
+多页	Pages
+转到第一页	First page
+转到最后一页	Last page
+复制当前页到新标签	Copy current page to a new tab
+所有页另存为…	Save all pages as…
+只导出本页…	Export current page…
+打印全部页面…	Print all pages…
+播放全部页面	Play all pages
+将当前页保存为绘图工程	Save page as a project
+页	page
+保存全部	Save all
+_已编辑	_edited
+多页图片请保存为 TIFF、GIF 或 WebP。	Save multiple pages as TIFF, GIF or WebP.
+可编辑图层	Editable layers
+单层	Single layer
+页码	Page no.
+图像与文件属性	Image and file properties
+打开所在目录	Show in folder
+复制信息	Copy details
+·   多页预览	·   Page preview
+播放	Play
+编辑此页	Edit page
+页数异常。	Invalid page count.
+帧数或总像素过大，请先分段处理。	Too many frames or pixels. Process in batches.
+请选择 GIF、WebP 或 TIFF 格式。	Choose GIF, WebP or TIFF.
+动画画布超出内存预算。请导出多页 TIFF。	Animation exceeds available memory. Export as multi-page TIFF.
+相机厂商	Camera make
+相机型号	Camera model
+软件	Software
+修改时间	Modified
+拍摄时间	Taken
+曝光时间	Exposure time
+曝光程序	Exposure program
+曝光补偿	Exposure bias
+光圈	Aperture
+最大光圈	Max. aperture
+闪光灯	Flash
+焦距	Focal length
+测光模式	Metering mode
+镜头	Lens
+像素尺寸	Pixel size
+分辨率	Resolution
+画布色深	Color depth
+所在位置	Location
+类型	Type
+大小	Size
+字节	bytes
+属性	Properties
+最后写入	Last written
+元数据	Metadata
+读取失败	Could not read
+第	No.
+文档预览	Document preview
+记录	Record
+显示文件名	Show file names
+添加序号	Number items
+图片投影	Image shadow
+统一尺寸	Match size
+扫描双面	Duplex scan
+背面倒序	Reverse backs
+自动纠偏	Auto deskew
+自动伽马	Auto gamma
+仅处理选中的项目	Process selection only
+记住计数器	Remember counter
+跳过已有文件	Skip existing files
+转为灰度图	Grayscale
+扫描与整理   ·   棱镜截图	Scan & organize   ·   PrismSnap
+批量处理   ·   棱镜截图	Batch processing   ·   PrismSnap
+添加文件…	Add files…
+从扫描仪获取…	Scan…
+纠偏	Deskew
+调整	Adjust
+提取选区	Extract
+更多	More
+扫描与整理	Scan & organize
+批量处理	Batch processing
+从左侧选择图片，在中央编辑。拖动缩略图可调整顺序。	Select an image on the left to edit it. Drag thumbnails to reorder.
+全选	Select all
+反选	Invert
+仅留选中	Keep selected
+纵向拼接	Join vertically
+横向拼接	Join horizontally
+多页 PDF	Multi-page PDF
+批量打印	Batch print
+按编号逐张导出	Export numbered images
+多页 TIFF	Multi-page TIFF
+网格拼图	Grid collage
+邮件草稿 · 多附件	Email draft · Multiple attachments
+ZIP 无损	ZIP lossless
+LZW 无损	LZW lossless
+G3 传真黑白	G3 fax B&W
+G4 传真黑白	G4 fax B&W
+JPEG 有损	JPEG lossy
+起始对齐	Start
+末端对齐	End
+间距 px	Gap (px)
+缩放 %	Scale %
+网格列数	Columns
+标题字体…	Title font…
+模板	Template
+起始编号	Starting number
+增量	Step
+重置编号	Reset counter
+压缩	Compression
+输出	Output
+处理	Process
+预览结果	Preview
+关闭后会放弃尚未输出的页面。确认关闭？	Discard pages that have not been exported and close?
+页面与页脚设置…	Page & footer…
+生成并打开	Create and open
+保存 PDF…	Save PDF…
+打印预览…	Print preview…
+选择目录并导出…	Select folder and export…
+保存多页 TIFF…	Save multi-page TIFF…
+制作本地草稿…	Create local draft…
+发到编辑器	Send to editor
+向左旋转	Rotate left
+向右旋转	Rotate right
+手动校正倾角…	Straighten manually…
+自动去白边	Trim white edges
+复制到剪贴板	Copy to clipboard
+插入文字	Insert text
+橡皮擦	Eraser
+实际大小	Actual size
+绘图窗口…	Drawing window…
+刷新缩略图	Refresh thumbnails
+全部移除	Remove all
+从本次列表移除所有图片吗？	Remove all images from this list?
+整理页面	Organize pages
+添加扫描件或导入已有页面	Scan or import pages
+添加图片、PDF 或多页 TIFF 开始	Add images, PDFs or multi-page TIFFs to begin
+要移除尚未保存的页面吗？	Remove unsaved pages?
+移除页面	Remove page
+仅更改本次输出中的标题	Edit title for this export only
+先在页面中选择要提取的区域。	Select the area you want to extract first.
+· 选区	· Selection
+添加图片或文档	Add images or documents
+正在加载	Loading
+请翻转原稿，确认后扫描背面。	Turn over the originals and confirm to scan the backs.
+双面扫描	Duplex scan
+请先选择自动纠偏、对比度或伽马。	Choose auto deskew, contrast or gamma first.
+双面重排	Reorder duplex
+请先依次放入正面和背面，输入其中正面页数。	Add fronts, then backs. Enter the number of front pages.
+请选择要处理的图片。	Select images first.
+预览已更新。选择左侧缩略图即可继续编辑。	Preview updated. Select a thumbnail to resume editing.
+文档	Document
+WebP 无损	WebP lossless
+打开输出目录	Open output folder
+文档扫描件	Scanned document
+将拼图另存为…	Save combined image as…
+使用系统扫描向导	Use system scan wizard
+对比度	Contrast
+-100 至 100，默认 +10	−100 to 100, default +10
+0.1 至 5，大于 1 时变亮	0.1–5, above 1 brightens
+邮件主题	Subject
+仅生成本地 EML 草稿	Create a local EML draft only
+扫描与校正	Scan & correct
+刷新设备	Refresh devices
+扫描…	Scan…
+重排正反面…	Interleave sides…
+选中页面批量校正	Correct selected pages
+未找到扫描仪。请连接 WIA 设备，或从文件导入。	No scanner found. Connect a WIA scanner or import a file.
+测试使用预置样页。	Using sample pages for this test.
+请填写附件名。	Enter an attachment name.
+附件重名，请缩短文件名或修改模板。	Duplicate attachment name. Shorten it or edit the template.
+多页文件超出内存限制，请分批导入	File exceeds available memory. Import in batches.
+PDF 过长，请分批导入	PDF too long. Import in batches.
+没有可导出的页面。	No pages to export.
+请先填写文件名。	Enter a file name.
+录制前未选择摄像头。	No camera was selected before recording.
+请先切分正在录制的片段。	Split the current segment first.
+纯摄像头录制不会切换到采集桌面。	Camera-only recording does not capture the desktop.
+最小画中画	Minimize inset
+恢复原尺寸	Restore size
+摄像头全屏	Full-screen camera
+暂时关闭摄像头	Turn camera off temporarily
+切换镜头…	Switch camera…
+镜头 ▾	Camera ▾
+已关 ▾	Off ▾
+镜头切换失败	Camera switch failed
+视频编码器未能正常结束，已保留临时片段。	Encoder stopped unexpectedly. Temporary segments were kept.
+没有音频输入。	No audio input.
+录制片段过短或设备未提供有效数据。	Segment too short or no valid device data.
+未生成有效片段。	No valid segments.
+保存格式与录制计划不一致。	Output format differs from recording plan.
+目标已存在，请换一个文件名。	File already exists. Choose another name.
+渐变	Gradient
+选色	Pick
+请输入数字字号。	Enter a numeric font size.
+字号范围为 4 至 220。	Use a font size from 4 to 220.
+日期时间	Date and time
+清空文字	Clear text
+背景	Background
+透明	Transparent
+反向	Reverse
+设计标题页   ·   棱镜截图	Design title card   ·   PrismSnap
+应用到标题页	Apply to title card
+设计标题页	Design title card
+画布底色	Canvas color
+主标题	Title
+描述	Description
+页眉、主标题和描述分别设置，画布底色对整页生效。	Set each text style separately. The background covers the entire card.
+实际标题页预览为 16∶9	16∶9 title card preview
+空标题不会取代最近一次有效预览	An empty title keeps the last valid preview
+素材整理	Organize media
+标题三处分别保留字体、颜色和样式	Each field has its own font, color and style
+转码与提取音频	Convert & extract audio
+选择原片和目标文件，可将录制视频单独转换为 MP4、WMV、GIF，也可提取音轨。	Select an input and output to convert video to MP4, WMV or GIF, or extract audio.
+动画 GIF	Animated GIF
+提取 M4A	Extract M4A
+提取 MP3	Extract MP3
+保留原始尺寸	Original size
+很高	Very high
+高	High
+中等	Medium
+低	Low
+很低	Very low
+缩小后锐化	Sharpen after resizing
+选择视频或音频文件开始	Select video or audio to start
+_音轨	_audio
+_转换	_converted
+请选择所在目录已存在的文件。	Select a file in an existing folder.
+选择源文件	Select input
+源文件	Input
+目标文件	Output file
+最大宽度	Max. width
+画质	Quality
+音频质量	Audio quality
+播放结果	Play result
+转换	Convert
+提取音频	Extract audio
+请选择源文件和目标文件。	Select input and output files.
+未找到源文件。	Input file not found.
+请另选目标，保留原始文件。	Choose a different output to keep the original.
+请使用与选项一致的目标扩展名。	Match the extension to the selected format.
+文件已存在	File exists
+检查源文件…	Checking input…
+已完成	Complete
+·    耗时	·    Elapsed
+已停止，保留原有文件。	Stopped. Original files are intact.
+已另存片段	Clip saved
+请检查选项后重试。	Check your settings and try again.
+录制框需要位于单个显示器内，或在录制选项中允许跨屏移动。	Keep the frame on one screen or allow movement across screens.
+请检查标题页参数。	Check the title card settings.
+标题片段保存后尺寸或时长异常。	Unexpected title card dimensions or duration.
+片头准备	Prepare intro
+录制片头	Record intro
+正在录入勾选的声音。片头期间不采集桌面和摄像头。	Recording selected audio. Screen and camera capture will begin after the intro.
+片头为静音，选择开始后再采集屏幕。	Silent intro. Screen capture begins when you press Start.
+准备好后点击开始录制	Start recording when ready
+正在录制片头	Recording intro
+取消录制	Cancel recording
+开始录制	Start recording
+媒体处理失败，请检查输入文件、设备和磁盘空间。	Media processing failed. Check the input, device and free space.
+两次未能启动。请检查本地媒体工具路径及磁盘状态。	Two launch attempts failed. Check the media tools path and disk.
+请使用新文件名，保留源文件。	Use a new name to keep the original.
+未支持该导出格式。	Unsupported export format.
+图层单独区间数量过多，请分段导出。	Too many layer ranges. Export in sections.
+未生成有效的媒体内容。	No valid media was generated.
+视频绘图层无效。	Invalid video drawing layer.
+已加入可编辑绘图层。动态模糊和马赛克可在成片预览中检查。	Editable drawing layer added. Check motion blur and pixelation in the rendered preview.
+工程包含未支持的图形。	Unsupported shapes in project.
+工程标注尺寸或长度超出范围。	Annotation size or length is out of range.
+未知的工程标注类型。	Unknown annotation type.
+工程大于 32 MB。	Project exceeds 32 MB.
+无效的剪辑工程，或版本不受支持。	Invalid project or unsupported version.
+工程大于 32 MB，请减少标注。	Project exceeds 32 MB. Reduce annotations.
+绘图层	Drawing layer
+荧光笔	Highlighter
+线条	Line
+请检查标注的显示区间。	Check the annotation time range.
+请先设定有效的区间起点与终点。	Set a valid in and out point first.
+删除段须在剪辑范围内。	Cuts must stay within the clip.
+删除段请勿重叠。	Cuts may not overlap.
+已达到 512 段删除区间。	Limit reached (512 cuts).
+选择视频，将放大倍数调至 1 倍以上再添加。	Select a video and set zoom above 1×.
+缩放段请勿重叠。	Zoom effects may not overlap.
+已达到 64 段缩放区间。	Limit reached (64 zooms).
+已添加区间，导出时应用。选择列表项可跳转到对应时间。	Range added for export. Select a row to seek to it.
+正在导出，确定要取消导出并关闭吗？	Cancel the current export and close?
+视频剪辑	Video editor
+是否保存剪辑工程？工程会保留时间区间和可编辑标注。	Save this project with its time ranges and editable annotations?
+请先打开媒体文件。	Open a media file first.
+保存剪辑工程，与源文件放在同一目录可自动关联	Save next to the source for automatic relinking
+请勿覆盖源文件。	Keep the source file intact.
+已保存工程，保留原始媒体文件可继续编辑	Project saved. Keep the original media for further editing.
+请选择工程的原始文件	Locate the source file
+预览标题页	Preview title card
+适合 ▾	Fit ▾
+打开视频后可切换显示比例。	Open video to adjust the display scale.
+原始像素  100%	Actual pixels  100%
+已到 20 倍上限	20× zoom limit reached
+请使用新的文件名和相同的扩展名来保留已经处理的部分。	Use a new name with the same extension to keep the partial export.
+停止处理	Stop processing
+_片段	_clip
+请使用一个新文件名，保留源文件与原定目标。	Choose a new name to keep both the input and original target.
+请指定存在的源文件。	Select an existing source file.
+请另选目标文件，保留原片。	Choose another output to protect the original.
+请选择有效的输出类型。	Select a valid output type.
+源文件中没有音轨。	No audio track in source.
+纯音频源需要选择音频格式。	Choose an audio format for audio-only input.
+未读取到有效时长。	No valid duration.
+请检查输出参数。	Check your output settings.
+还原	Restore
+录制中   ·   PrismSnap	Recording   ·   PrismSnap
+红色画笔	Red pen
+蓝色画笔	Blue pen
+橡皮	Erase
+清除全部	Clear all
+退出绘制    Esc	Exit drawing    Esc
+收笔	Done
+以鼠标为中心标记放大，保存时合成	Set a zoom at the pointer for final rendering
+录制区域超出当前桌面，请重新选择。	Recording area outside the desktop. Select again.
+窗口或控件…	Window or control…
+自由矩形…	Rectangle…
+重复上次区域	Repeat last area
+设置固定宽高…	Set fixed size…
+上次录制的文件已移动。	Last recording has been moved.
+剪辑、转码或提取音频	Edit, convert or extract audio
+打开文件位置	Open file location
+新建邮件草稿	New email draft
+录制文件已保存。	Recording saved.
+请用功能键或带 Ctrl、Alt 的组合键。	Use a function key or a shortcut with Ctrl or Alt.
+录制选项	Recording options
+画面	Video
+设置固定录制区域及输出画面	Set capture area and output size
+固定宽高	Fixed size
+原始像素	Actual pixels
+录制中放大	Zoom while recording
+以按下快捷键时的光标为中心	Center on the pointer when the shortcut is pressed
+星形	Star
+鼠标特效	Mouse effects
+效果颜色	Effect color
+移动取景	Pan frame
+录制边界	Frame border
+边界颜色	Border color
+边框绘制在所选区域外围。录制期间可用画笔批注，放大段在保存时合成。	The border sits outside the frame. Draw during recording. Zooms render on save.
+摄像头	Camera
+摄像头画中画	Camera overlay
+正方形	Square
+圆角正方形	Rounded square
+椭圆形	Oval
+位置与形状	Position & shape
+宽度占比	Width
+%  ·  范围 5 至 80	%  ·  5 to 80
+边框厚度	Border width
+像素  ·  0 至 24	px  ·  0 to 24
+显示	Display
+在录制主界面勾选摄像头后选择设备。全屏模式仅输出摄像头影像，不合成桌面。	Enable the camera in the recorder to select a device. Full screen captures the camera only.
+声音	Audio
+分别调整录音电平	Adjust audio levels separately
+麦克风	Microphone
+%   ·   0 至 400	%   ·   0 to 400
+扬声器	Speakers
+WMV 最高 192 kbps	WMV up to 192 kbps
+这里的增益仅作用于输出文件。点击音效由程序按时间生成，无需启用麦克风。	Gain only affects the output. Click sounds are generated by the app and work without a microphone.
+设备	Device
+Windows 声音设置	Windows sound settings
+点击输入框，再按组合键	Click a field, then press a key combination
+暂停与继续	Pause / resume
+放大与还原	Zoom / restore
+停止录制	Stop recording
+控制条颜色	Bar color
+确认	Confirm
+默认快捷键	Default shortcuts
+保存规则与录制完成后的动作	Naming rules and actions after recording
+列表…	List…
+序号起点	Start number
+### 为三位序号，$Y $M $D 为年月日，$H $N $S 为时分秒，$Z 为毫秒。重名文件会自动跳过。	### is a three-digit counter. $Y $M $D are year, month and day. $H $N $S are time and $Z milliseconds. Existing names are skipped.
+显示已保存提示	Show save notification
+打开所在文件夹	Open folder
+播放录制	Play recording
+在剪辑器中打开	Open in video editor
+视频标题	Video title
+标题文字	Title text
+片头	Intro
+设计与预览…	Design & preview…
+录制演示	Presentation
+仅使用已勾选的音源。定时录制按设置的秒数结束片头。	Only checked inputs are recorded. Scheduled intros end after the specified duration.
+请使用三组不同的快捷键。	Use three different shortcuts.
+请填写标题文字。	Enter a title.
+鼠标特效尺寸	Pointer effect size
+摄像头比例	Camera scale
+音效	Sound effect
+序号	Number
+标题时长	Title duration
+定时录制	Schedule recording
+先设置录制范围和音源，再选择开始与结束时间。跨过午夜时自动按次日计算。	Set capture area and audio first. An earlier stop time means the next day.
+结束时刻	End time
+时长（秒）	Seconds
+MP3 纯音频	MP3 audio only
+精细	Fine
+高清	HD
+节省空间	Compact
+超高	Ultra
+极小文件	Smallest file
+自动文件名	Auto name
+到时正常保存后，倒计时 30 秒再让电脑睡眠	Sleep 30 seconds after a successful scheduled save
+开始时刻格式为 HH:mm 或 HH:mm:ss。	Enter the start time as HH:mm or HH:mm:ss.
+请填写结束时刻或整秒时长。	Enter an end time or a whole number of seconds.
+请检查时间	Check the time
+不需要填写扩展名	Omit the extension
+自动按录制选项中的模板命名	Use the recording name template
+开始时刻	Start time
+24 小时制	24-hour time
+录制到	Record until
+预计结束	Expected end
+格式与画质	Format & quality
+浏览	Browse
+定时录制的保存位置	Save scheduled recording to
+此目录尚未创建。	Folder does not exist yet.
+命名	Naming
+MP3 仅录制声音。电脑需要保持唤醒。手动停止、取消或保存失败时不会进入睡眠。	MP3 records audio only. Keep the PC awake. Manual stop, cancel or save errors prevent sleep.
+视频质量	Video quality
+音频码率可在录制选项的声音页设置	Change the audio bitrate in Recording options › Audio
+核对录制计划…	Review schedule…
+请先在主窗口勾选麦克风或扬声器。	Enable the microphone or speakers in the main window first.
+确认定时录制	Confirm schedule
+开始录制前	Before recording
+核对采集范围、输入设备和保存设置。确认后才会启动录制。	Review capture area, inputs and output before starting.
+音频格式	Audio format
+开	On
+关	Off
+取景范围	Capture area
+录制框随鼠标移动，可进入其他显示器。	The frame follows the pointer across screens.
+录制框随鼠标移动，限起始显示器内。	The frame follows the pointer on this screen.
+手动结束	Manual stop
+录制倒计时	Countdown
+录制长度	Duration
+自动保存成功后倒计时 30 秒，可取消睡眠。	You have 30 seconds to cancel sleep after autosave.
+扬声器录音已关闭，视频中的系统声音不会被录入。	Speaker capture is off. System audio will be omitted.
+下次直接开始普通录制	Skip review next time for regular recordings
+返回调整	Back
+确认并开启定时	Confirm schedule
+计划开始时间已过，请返回重新设置。	Start time has passed. Go back and update it.
+录制已暂停	Recording paused
+保存当前片段、返回录制，或放弃本次录制。	Save this clip, resume or discard the recording.
+已录制	Recorded
+放弃…	Discard…
+确定永久放弃本次录制的临时片段吗？	Permanently discard the temporary segments for this recording?
+放弃此次录制	Discard recording
+继续录制	Resume
+录制_	Recording_
+录制已保存	Recording saved
+你在这次定时录制中选择了完成后睡眠。	Sleep after saving is enabled for this schedule.
+30 秒后睡眠	Sleep in 30 seconds
+保持唤醒	Stay awake
+Windows 未进入睡眠。文件已保存。	Windows did not go to sleep. The recording was saved.
+录屏工作室  ·  PrismSnap	Recording studio  ·  PrismSnap
+从输出文件夹中恢复意外中断的临时片段	Recover interrupted recordings from the output folder
+扬声器所用播放设备	Speaker playback device
+麦克风所用录音设备	Microphone recording device
+可填秒数或 24 小时时刻。时长为 0 时手动停止。	Enter seconds or 24-hour time. Use 0 for manual stop.
+在光标处标记放大区间，保存时合成	Mark zoom at the pointer for rendering on save
+切换画中画、全屏或暂时关闭摄像头	Toggle inset, full screen or camera off
+在录制区域现场绘制	Draw live in the recording area
+正在准备	Preparing
+请将控制条移出画面	Move controls out of the frame
+检测到临时录制片段，点击“恢复片段”可尝试导出。	Temporary recording found. Use Recover clips to try exporting it.
+未检测到 DirectShow 摄像头。	No DirectShow camera detected.
+保存录制文件	Save recording
+当前输出目录中未检测到中断的录制。	No interrupted recordings in this folder.
+选择 .prismsnap- 开头的临时录制目录，默认为最新一项	Select a .prismsnap- folder. The latest is selected by default.
+请选择当前输出目录内包含录制片段的 .prismsnap- 临时目录。	Select a .prismsnap- folder with video clips inside the output folder.
+尝试逐段恢复，原片段将保留…	Recovering each clip and keeping the originals…
+请输入 0 至 86400 的整秒数，或 24 小时时刻（如 14:30）。	Enter 0–86400 seconds or a 24-hour time, e.g. 14:30.
+录制 MP3 请勾选扬声器或麦克风。	Enable the speakers or microphone for MP3.
+请先选择摄像头。	Select a camera first.
+录制范围过小。	Recording area too small.
+录制目录	Recording folder
+快捷键冲突，请使用按钮	Shortcut in use. Use the buttons.
+已错过定时录制时段。	Scheduled recording time has passed.
+正在准备…	Preparing…
+已取消片头和录制。	Intro and recording canceled.
+已取消定时录制。	Schedule canceled.
+正在切换…	Switching…
+正在保存…	Saving…
+已放弃此次录制。	Recording discarded.
+颜色请填写如 #197562 的十六进制值。	Enter a hex color, e.g. #197562.
+声音片段过长，请暂停录制再继续。	Audio clip too long. Pause, then resume.
+请检查录制文件名。	Check the recording name.
+文件名重复次数过多，请调整模板或计数器。	Too many duplicate names. Adjust the template or counter.
+请检查文件名模板长度与字符。	Check the name length and characters.
+该模板已在列表中。	This template is already listed.
+录制文件名模板	Recording names
+每一种模板都能预览，保存选项后生效。	Preview any template. Save the options to apply.
+###  连续编号     @  随机字符     $Y $M $D  年月日     $H $N $S  时分秒	###  Counter     @  Random     $Y $M $D  Date     $H $N $S  Time
+使用模板	Use template
+恢复_	Recovered_
+未能恢复有效片段，已保留原文件。	No valid clip recovered. The original files are intact.
+打开视频、音频或剪辑工程	Open video, audio or project
+保存剪辑后的成片	Save edited video
+保存可编辑工程	Save editable project
+导出动画 GIF	Export animated GIF
+查看原文件属性	View source properties
+播放或暂停	Play / pause
+静音或恢复声音	Mute / unmute
+前后逐帧移动	Step by frame
+停止，返回开头	Stop and rewind
+跳到片尾	Jump to end
+复制当前画面和标注	Copy frame with annotations
+进入绘图	Start drawing
+在当前位置插入标题	Insert title here
+按时长剪切	Cut by duration
+选择局部放大区域	Choose a zoom area
+撤销轨道或标注更改	Undo track or annotation change
+删除选中的对象	Delete selected object
+显示原始像素	Show actual pixels
+鼠标中键	Middle button
+拖动画面	Drag video
+缩放画面或时间轴	Zoom video or timeline
+Shift+滚轮	Shift+wheel
+平移	Pan
+取消拖动	Cancel drag
+打开快捷键帮助	Show shortcuts
+原文件已移动或删除。	Source file moved or deleted.
+文件大小	File size
+时长	Duration
+仅音频	Audio only
+帧率	Frame rate
+音轨	Audio track
+有	Yes
+文件夹	Folder
+视频剪辑快捷键	Video editor shortcuts
+媒体属性	Media properties
+输入按键或功能过滤列表	Filter by key or action
+搜索按键或功能	Search shortcuts
+没有匹配的快捷键	No matching shortcuts
+正在合并保留的片段。中断保存后仍可使用恢复片段。	Joining clips. Use Recover clips if saving is interrupted.
+停止当前 MP4 保存，使用同一组录制片段另存 WMV 吗？	Stop saving MP4 and save the same clips as WMV?
+停止保存并保留临时片段吗？	Stop saving and keep the temporary clips?
+正在停止…	Stopping…
+另存为 WMV	Save as WMV
+停止保存	Stop saving
+重新保存为 WMV…	Saving again as WMV…
+正在合并片段…	Joining clips…
+删除段需互不重叠，并且完全落在剪辑范围内。	Cuts must be separate and fully inside the clip.
+标题页需在剪辑范围内，时长 0.1 至 600 秒，最多 64 张。	Keep up to 64 titles, 0.1–600 seconds each, inside the clip.
+请至少保留一帧原始内容。	Keep at least one original frame.
+输入文件没有视频轨道。	Input has no video track.
+目标视频尺寸过大。	Output dimensions are too large.
+请检查缩放区间、中心点与倍率。多段缩放请勿重叠。	Check zoom ranges, center and scale. Avoid overlaps.
+源文件没有可提取的音轨。	No audio track to extract.
+手动停止	Manual stop
+定时录制时长必须至少为 10 秒。	Schedule at least 10 seconds.
+请选择保存录制文件的文件夹。	Select a recording folder.
+请选择有效的输出文件夹。	Choose a valid output folder.
+请检查文件名，避开空名、保留名、路径符号或过长的名称。	Avoid empty, reserved or long names and path separators.
+文件名已存在，请使用新名称。	Name already exists. Use a new name.
+请先选择输出格式。	Select an output format.
+请先暂停录制。	Pause recording first.
+录音设备	Recording devices
+电平取自 Windows 的当前端点。只有在开始录制后才会写入勾选的音轨。	Levels come from the active Windows devices. Checked tracks are saved only while recording.
+播放电平	Playback level
+输出增益	Output gain
+输入电平	Input level
+增强较轻的扬声器声音	Boost quiet speaker audio
+声音处理	Audio processing
+未找到可用的	No available
+麦克风。	microphone.
+扬声器。	speakers.
+默认扬声器	Default speakers
+默认麦克风	Default microphone
+设备状态已变化，请刷新列表。	Device state changed. Refresh the list.
+扬声器 · 演示	Speakers · Demo
+麦克风 · 演示	Microphone · Demo
+增益范围为 0 至 400%。	Gain ranges from 0 to 400%.
+勾选左侧声源后生效	Enable the input on the left to apply
+无效的视频导出设置。	Invalid video export settings.
+请指定 2 至 16384 的宽与高。	Use width and height from 2 to 16384.
+已更新所选区间。	Selected range updated.
+恢复	Resume
+静音	Mute
+转换原片或提取音频…	Convert input or extract audio…
+保存当前画面…	Save frame…
+复制当前画面    Ctrl+C	Copy frame    Ctrl+C
+显示原始像素    Ctrl+1	Actual pixels    Ctrl+1
+适合窗口    Ctrl+0	Fit window    Ctrl+0
+清除缩放效果	Clear zoom effects
+撤销上次剪切	Undo last cut
+文件属性    Alt+Enter	File properties    Alt+Enter
+快捷键帮助    F1	Shortcuts    F1
+请先打开视频。	Open a video first.
+原片已切换。	Source changed.
+已复制当前帧和标注。	Frame and annotations copied.
+_帧	_frame
+已保存画面	Frame saved
+取消预览	Cancel preview
+正在准备预览…	Preparing preview…
+已预览剪辑、标题和音轨。导出时使用所选文件格式。	Preview includes edits, titles and audio. Export uses the selected format.
+预览已取消。	Preview canceled.
+导出	Export
+剪辑预览  ·	Preview  ·
+重播	Replay
+系统媒体播放器未能播放该文件	System player could not play this file
+视频剪辑  ·  PrismSnap	Video editor  ·  PrismSnap
+Ctrl + S 保存视频或音频	Ctrl + S to save video or audio
+按输出效果预览剪辑、标注、标题和缩放	Preview cuts, annotations, titles and zooms
+支持拖入视频或音频文件	Drop video or audio here
+拖动时间轴定位，在预览画面上绘制标注。	Drag the timeline to seek. Draw annotations on the preview.
+从当前播放位置按时长剪切    X	Cut by duration at the playhead    X
+绘制可再次编辑的编号、文字框、箭头、图标或动态模糊区域	Add editable numbers, text, arrows, icons or blur regions
+在这里输入文字	Enter text here
+编辑已有标注	Edit annotation
+多段删除与局部放大	Cuts and zooms
+插入标题页	Insert title
+包含下方标题页	Include title below
+副标题，可留空	Optional subtitle
+画面尺寸、GIF 与音轨	Dimensions, GIF & audio
+宽度 px	Width px
+高度 px	Height px
+缩放后锐化	Sharpen after resize
+导出视频时静音	Mute exported video
+拖动色条移动，拖动两端调整时长，右键管理轨道	Drag a bar to move, drag ends to trim, right-click to manage
+上一帧  ←	Prev. frame  ←
+下一帧  →	Next frame  →
+仅影响预览	Preview only
+按原片时间导出当前帧及标注	Export frame and annotations at source time
+Ctrl+1 原始像素 · Ctrl+0 适合窗口 · Ctrl+滚轮缩放 · 按住中键平移	Ctrl+1 actual size · Ctrl+0 fit · Ctrl+wheel zoom · Middle drag to pan
+打开文件或将媒体拖到此处	Open a file or drop media here
+系统缺少该格式的播放组件，可拖动时间轴查看单帧并导出。	Playback component missing. Scrub to view frames and export.
+源文件分辨率或时长与工程不符。	Source dimensions or duration differ from project.
+未能读取媒体时长。	Could not read media duration.
+·    音频	·    Audio
+当前文件仅有音轨	Audio only
+时间轴对应原片。可拖动定位、绘制标注，点“预览成片”查看全部效果。	Timeline follows the source. Seek and annotate, then preview the result to check all effects.
+时间请填写非负秒数。	Use non-negative seconds.
+_剪辑.	_edit.
+请使用新文件名，保留原片。	Use a new name to keep the source.
+取消导出	Cancel export
+准备导出…	Preparing export…
+导出中	Exporting
+已取消导出。	Export canceled.
+已另存完成的部分	Completed portion saved
+导出失败	Export failed
+请先打开有效的视频。	Open a valid video first.
+请填写标题。	Enter a title.
+标题字号范围为 8 至 220。	Use a title size of 8–220.
+请核对插入点与时长，列表至多容纳 64 个标题。	Check position and duration. Up to 64 titles are supported.
+标题已加入列表。可继续输入下一张标题，双击列表可取回编辑。	Title added. Type another or double-click a title to edit.
+保留范围	Keep range
+图层	Layers
+单击定位，Ctrl + 滚轮缩放时间轴，Shift + 滚轮平移	Click to seek, Ctrl+wheel to zoom, Shift+wheel to pan
+转到起点	Go to start
+转到终点	Go to end
+编辑	Edit
+恢复完整范围	Reset range
+撤销剪切	Undo cut
+从这里剪切…    X	Cut from here…    X
+撤销轨道操作    Ctrl+Z	Undo track edit    Ctrl+Z
+显示完整时间轴	Fit timeline
+范围	Range
+缩放	Zoom
+Esc 取消	Esc to cancel
+已撤销上一次轨道编辑。	Track edit undone.
+已取消轨道编辑。	Track edit canceled.
+·    Ctrl+Z 撤销	·    Ctrl+Z to undo
+已更新轨道。Ctrl+Z 可撤销。	Track updated. Press Ctrl+Z to undo.
+时长至少为一帧，请保留一帧原始内容，并避开已剪掉的区间。	Cut at least one frame. Keep one original frame and avoid previous cuts.
+请把播放头移到保留范围中尚未剪切的位置，至少保留一帧。	Move to an uncut point inside the range. Keep at least one frame.
+向后剪切    从播放头开始	Forward    Start here
+反向剪切    在播放头结束	Backward    End here
+时长，单位为秒	Duration in seconds
+添加剪切段	Add cut
+到前一边界	Prev. boundary
+到后一边界	Next boundary
+输入秒数，最短一帧	Enter seconds, at least one frame
+悬浮栏语言资源不完整。	Toolbar language data incomplete.
+辨識	OCR
+语言	Language
+悬浮栏语言验证失败	Toolbar language check failed
+语言表数量异常。	Unexpected number of languages.
+线条文字	Line label
+文字跟随线段移动。留空可以去除文字。	Text moves with the line. Leave blank to remove it.
+工程图片大小异常	Invalid image dimensions
+图层需要 PNG 图片	Layer image must be PNG
+工程版本未知或数据不完整	Unknown version or incomplete project
+标注文件为空	Empty annotations
+缺少底图	Missing base image
+标注参数超出范围	Annotation values out of range
+标注样式不正确	Invalid annotation style
+拖动调整画布边界，空白区域为透明	Drag to change canvas bounds. Empty areas are transparent.
+剪贴板内没有图片或文字	No image or text on the clipboard
+未知编辑命令	Unknown edit command
+表情与符号	Emoji & symbols
+也可键入任意符号	Or type any symbol
+插入	Insert
+设置字体	Font
+棱镜截图   PrismSnap   0123	PrismSnap   AaBb   0123
+图片说明	Caption
+在图片底部添加说明文字	Add text below the image
+添加水印	Add watermark
+选择图片作为水印…	Choose watermark image…
+插入后可拖动、调整大小和透明度	Drag, resize and adjust opacity after insertion
+选择水印	Choose watermark
+插入图片	Insert image
+请选择水印图片。	Choose a watermark image.
+宽高与分辨率必须为正数。	Width, height and resolution must be positive.
+调整画布大小	Canvas size
+调整图像尺寸	Resize image
+选择标准尺寸或指定打印单位。	Choose a preset or a print unit.
+北美信纸  ·  8.5 × 11 in	US Letter  ·  8.5 × 11 in
+百分比	Percent
+锁定比例	Lock ratio
+平滑抗锯齿	Anti-alias
+白色	White
+黑色	Black
+预设	Preset
+交换	Swap
+DPI 范围 20 至 2400。	DPI must be between 20 and 2400.
+尺寸超出范围，请缩小画布。	Size out of range. Reduce the canvas.
+请输入有效的宽、高和 DPI。	Enter a valid width, height and DPI.
+图像锚点	Anchor
+剪贴板没有图片	Clipboard has no image
+绘图    ·    棱镜截图	Draw    ·    PrismSnap
+完成绘图	Finish
+样式	Style
+透明填充	No fill
+文件与工具	File & tools
+绘图快捷键	Drawing shortcuts
+另存图像…	Save image as…
+文字识别…	Recognize text…
+合并所有标注	Flatten annotations
+移动与选择	Select & move
+矩形文字	Text box
+直线	Line
+折线	Polyline
+荧光区域	Highlight area
+椭圆文字	Oval text
+波浪线	Wavy line
+多边形填充	Filled polygon
+实心矩形	Filled rectangle
+实心椭圆	Filled ellipse
+上次使用的工具	Last tool
+选择对象	Select object
+选择画布	Canvas selection
+矩形文字框	Text box
+椭圆文字框	Oval text box
+步骤序号	Step number
+花样线条	Decorative line
+实心多边形	Filled polygon
+手绘荧光笔	Freehand highlighter
+区域高亮	Area highlight
+油漆桶	Fill
+直角折线	Elbow line
+括号	Bracket
+局部放大镜	Magnifier
+多边形	Polygon
+聚光灯	Spotlight
+鼠标指针	Pointer
+弧形文字	Curved text
+仿制图章	Clone stamp
+圆角选区	Rounded selection
+多边形选区	Polygon selection
+自由选区	Free selection
+吸管取色	Eyedropper
+设置透明色	Transparent color
+表情符号	Emoji
+旋转后画布过大，请选择自动裁剪。	Rotated canvas too large. Choose automatic crop.
+按角度旋转	Rotate by angle
+镜面倒影	Reflection
+阴影与边框	Shadow & border
+角度 (°)	Angle (°)
+画布	Canvas
+扩展以容纳完整图像	Fit entire image
+保持原尺寸并裁切	Crop to original size
+自动裁剪 · 最大矩形	Auto crop · Largest rectangle
+自动裁剪 · 保持宽高比	Auto crop · Keep ratio
+倒影高度 %	Height %
+不透明度 %	Opacity %
+间隔 px	Gap px
+旋转 (°)	Rotation (°)
+阴影 %	Shadow %
+自定底色	Custom background
+外发光	Glow
+纯色边框	Solid border
+双线边框	Double border
+圆角 px	Radius px
+偏移 px	Offset px
+纯白	Pure white
+海蓝	Ocean
+珊瑚红	Coral
+当前画笔	Current pen
+浅灰	Light gray
+深色	Dark
+暖灰	Warm gray
+按住看原图	Hold for original
+全屏对照…	Compare full screen…
+应用将合并当前标注，可撤销。	Apply to flatten annotations. You can undo this.
+编辑文字	Edit text
+字体与字号…	Font & size…
+旋转图片	Rotate image
+镜像图片	Mirror image
+复制一份	Duplicate
+置于顶层	Bring to front
+置于底层	Send to back
+删除标注     Del	Delete annotation     Del
+裁切到选区     Enter	Crop to selection     Enter
+复制选区	Copy selection
+剪切选区     Ctrl+X	Cut selection     Ctrl+X
+用画笔色填充	Fill with pen color
+反向选择     Ctrl+Shift+I	Invert selection     Ctrl+Shift+I
+设置位置与大小…	Position & size…
+局部模糊	Blur region
+选中整幅图	Select entire image
+复制整幅图	Copy entire image
+吸取此处颜色	Pick color here
+在下方输入文字，Ctrl + Enter 完成	Type below. Press Ctrl + Enter to finish.
+编辑标注	Edit annotation
+序号 0 – 999	Number 0–999
+Ctrl + Enter 完成	Ctrl + Enter to finish
+图片编辑	Image editor
+标注样式	Annotation style
+序号与图标	Numbers & icons
+实线	Solid
+短划线	Dash
+点线	Dot
+点划线	Dash-dot
+双点划线	Dash-dot-dot
+端点	Cap
+圆头	Round
+平头	Flat
+方头	Square
+直线箭头	Line arrow
+终点	End
+两端	Both
+两端圆点	Dot ends
+轮廓宽度   0 – 40	Outline width   0–40
+轮廓颜色	Outline color
+折线连接	Line join
+圆角	Round
+尖角	Miter
+斜切	Bevel
+括号形状	Bracket type
+方括号	Square
+圆括号	Round
+大括号	Curly
+尖括号	Angle
+波浪	Wave
+锯齿	Zigzag
+双线	Double
+轨道	Rail
+圆点	Dots
+文本框对齐	Text alignment
+两端对齐	Justify
+垂直对齐	Vertical
+顶部	Top
+垂直居中	Center
+底部	Bottom
+行距   %	Line spacing %
+内边距   px	Padding px
+文本框底色	Box background
+编号样式	Number style
+实心圆	Solid circle
+方形	Square
+空心圆	Ring
+菱形	Diamond
+仅文字	Text only
+编号方式	Numbering
+起始序号	Starting number
+指针 / 图标	Pointer / icon
+手形	Hand
+文本输入	Text
+十字	Cross
+点击	Click
+忙碌	Busy
+南北	N–S
+东西	E–W
+东北	NE
+东南	SE
+信息	Info
+问题	Question
+错误	Error
+提示	Hint
+笑脸	Smile
+完成	Done
+星星	Star
+爱心	Heart
+铅笔	Pencil
+方形编号圆角	Number radius
+鼠标高亮	Pointer halo
+左键	Left button
+右键	Right button
+水平阴影偏移  px	Shadow X  px
+垂直阴影偏移  px	Shadow Y  px
+阴影柔化   0 – 64	Shadow blur   0–64
+阴影强度  %	Shadow opacity %
+圆角半径  px	Radius px
+局部放大比例  %	Magnification %
+旋转角度  °	Angle °
+荧光与橡皮	Highlight & eraser
+荧光形状	Tip shape
+荧光缩进   0 – 128	Highlight inset   0–128
+柔化半径   0 – 64	Feather   0–64
+柔化作用于荧光笔、荧光区域、多边形和橡皮擦。	Feathering affects highlights, polygons and the eraser.
+配色	Colors
+文字色	Text color
+边框色	Border color
+重置阴影	Reset shadow
+标注 · Aa	Label · Aa
+视频绘图层需要保持原始尺寸	Keep the original video dimensions
+视频图层尺寸已改变，请撤销尺寸更改。	Layer size changed. Undo resize to proceed.
+视频绘图层   ·   棱镜截图	Video drawing layer   ·   PrismSnap
+在当前帧上标注。模糊与马赛克按每一帧的实际内容处理。	Annotate this frame. Blur and pixelation follow the content of each frame.
+应用绘图层	Apply layer
+样式…	Style…
+说明	Notes
+视频绘图工程回读失败。	Failed to reload drawing project.
+合成图层为空。	Empty composite.
+绘图键 F	Draw key F
+样式与阴影…	Style & shadow…
+插入线条文字…	Add line label…
+编辑线条文字…	Edit line label…
+文字保持水平	Horizontal label
+文字沿线条方向	Follow line
+顶部对齐	Align top
+底部对齐	Align bottom
+水平居中	Center horizontally
+相同宽度	Match width
+相同高度	Match height
+相同大小	Match size
+旋转与翻转	Rotate & flip
+水平翻转	Flip horizontal
+垂直翻转	Flip vertical
+左转 90°	Rotate left 90°
+右转 90°	Rotate right 90°
+恢复角度	Reset angle
+交换端点	Swap ends
+水平放置	Make horizontal
+垂直放置	Make vertical
+选中所有标注	Select all annotations
+与底图合并选中对象	Merge selection into image
+笔刷硬度  %	Hardness %
+笔刷直径  px	Diameter px
+单击预览图选取采样位置，或在画布上按 Ctrl 并单击。	Click the preview or Ctrl+click the canvas to set the sample point.
+本图采样	Sample current
+已选择当前图片	Current image selected
+选择外部源图…	External source…
+单击上方的图片指定采样位置	Click the image above to pick a sample point
+开始仿制	Start cloning
+示例 Aa	Sample Aa
+减少颜色数量	Reduce colors
+使用误差扩散抖动，平滑渐变	Error diffusion for smooth gradients
+目标颜色数（2 至 256）	Colors (2–256)
+画布尺寸超出可处理范围，最多 1.25 亿像素	Canvas exceeds the limit of 125 million pixels
+图像统计	Image statistics
+精确选区	Exact selection
+自定义尺寸	Custom size
+上次使用	Last used
+水平起点  X	Origin X
+垂直起点  Y	Origin Y
+宽度  px	Width px
+高度  px	Height px
+选区超出图像范围，请调整尺寸或起点。	Selection exceeds the image. Adjust size or origin.
+已复制标注	Annotation copied
+已复制选区	Selection copied
+垂直长条	Vertical strip
+水平长条	Horizontal strip
+起始列  X	First column X
+起始行  Y	First row Y
+当前画笔颜色	Current pen color
+按边扩展画布	Expand canvas
+左侧  px	Left px
+顶部  px	Top px
+右侧  px	Right px
+底部  px	Bottom px
+扩展前应用边缘效果	Apply edge effects first
+更多颜色…	More colors…
+边缘选项…	Edge options…
+处理结果	Result
+输入六位十六进制颜色，例如 #147D74。	Enter a six-digit hex color, e.g. #147D74.
+最多可保留 48 种颜色。	Save up to 48 colors.
+·   右键管理预设	·   Right-click to manage presets
+工具栏显示前八种颜色。右键色块可管理全部预设。	The first eight colors appear on the toolbar. Right-click a swatch for all presets.
+预设颜色	Color presets
+调色器…	Palette…
+前移	Earlier
+后移	Later
+应用颜色	Apply color
+移除指定背景色	Remove background color
+色差容限  0 – 255	Tolerance 0–255
+匹配全图相似颜色	Match colors throughout image
+柔化边缘	Soften edges
+色差容限请输入 0 至 255 之间的整数。	Use a whole number from 0 to 255.
+全图	Whole image
+连通区域	Contiguous
+转到画布取色	Pick from canvas
+调整光照	Lighting
+亮度与颜色	Light & color
+锐化与模糊	Sharpen & blur
+调整前	Before
+调整后	After
+并排	Side by side
+当前选区	Selection
+整幅图像	Entire image
+·    缩略预览	·    Thumbnail preview
+开始框选	Select area
+全部重置	Reset all
+聚光灯外侧	Outside spotlight
+亮度	Brightness
+羽化	Feather
+背景灰度	Desaturate
+背景色…	Background…
+轮廓	Outline
+描边	Stroke
+使用当前画笔色	Use pen color
+处理方式	Method
+锐化	Sharpen
+USM 锐化	Unsharp mask
+半径	Radius
+强度	Amount
+阈值	Threshold
+局部光照	Local lighting
+明暗	Tone
+伽马 %	Gamma %
+暗部	Shadows
+亮部	Highlights
+颜色通道	Channels
+红色	Red
+绿色	Green
+蓝色	Blue
+色相 °	Hue °
+饱和度	Saturation
+线宽（像素）	Stroke px
+字号（像素）	Size px
+填充	Fill
+填充矩形、椭圆、文字框和多边形	Fill rectangles, ovals, text boxes and polygons
+标注不透明度	Opacity
+拖动标注，双击编辑文字，拖右下角缩放。空白处拖动可框选 (V)	Drag to move, double-click text to edit, drag corner to resize. Drag outside to select (V)
+裁切	Crop
+拖动选择区域并确认裁切 (C)	Drag to select and confirm crop (C)
+拖动绘制箭头，按 Shift 锁定角度 (A)	Draw arrow. Shift locks angle (A)
+直线 (L)	Line (L)
+按 Shift 绘制正方形 (R)	Shift for square (R)
+按 Shift 绘制圆形 (O)	Shift for circle (O)
+按住并拖动画线 (P)	Drag to draw (P)
+荧光色带，拖出强调区域 (H)	Drag to highlight (H)
+单击放置文字 (T)	Click to add text (T)
+气泡	Bubble
+添加对话气泡	Add speech bubble
+单击放置连续编号 (S)	Click to add numbered steps (S)
+框选局部模糊，线宽控制强度 (B)	Drag to blur. Width sets strength (B)
+框选像素化，线宽控制强度 (M)	Drag to pixelate. Width sets strength (M)
+单击删除标注，拖动擦去底图像素 (E)	Click to remove annotation. Drag to erase pixels (E)
+拖动圈出要放大的细节	Drag around the detail to magnify
+插入图片、弧形文字、聚光、套索等	Images, curved text, spotlight, lasso and more
+折线箭头	Elbow arrow
+标注样式…	Annotation style…
+矩形文本框	Rectangular text
+椭圆文本框	Oval text
+设为透明色	Make transparent
+线宽	Width
+线条、文字、编号和阴影	Lines, text, numbers and shadows
+·  在画布上操作，Esc 返回选择	·  Draw on the canvas. Esc returns to select.
+先单击采样，再拖动仿制。Ctrl + 单击重新采样	Click to sample, drag to clone. Ctrl+click to resample
+源图与笔刷…	Source & brush…
+逐点单击绘制，双击完成，Esc 取消	Click to add points. Double-click to finish. Esc cancels
+拖动框选，按 Shift 保持正方形，拖动手柄调整选区	Drag to select. Shift for square. Drag handles to resize
+单击目标颜色，线宽决定颜色容差	Click a color. Width sets tolerance
+透明选项…	Transparency…
+编辑…	Edit…
+拖动移动，拖右下角缩放，方向键微调，右键查看更多	Drag to move or resize. Arrows to nudge. Right-click for more
+标尺校准	Calibrate ruler
+屏幕对角线长度（英寸），0 使用系统 DPI	Diagonal in inches. Use 0 for system DPI
+微调选区	Adjust selection
+方向键 移动    Shift + 方向键 调尺寸    Enter 截取	Arrows move    Shift+arrows resize    Enter captures
+已选第一个角	First corner set
+单击或按空格确认    Tab 切换对角	Click or Space to confirm    Tab switches corners
+矩形截图	Rectangle
+拖动或点两个角    Shift 正方形    Ctrl 松开微调	Drag or pick two corners    Shift square    Ctrl on release to adjust
+拖动选取    Ctrl 选窗口    Ctrl+V 从剪贴板贴图	Drag to select    Ctrl window    Ctrl+V pin clipboard
+自由截图	Freehand
+拖动或点击描点    空格加点    双击或回车闭合	Drag or click points    Space adds    Double-click or Enter closes
+右键或 Ctrl 预设尺寸    Shift+方向键 调整	Right-click or Ctrl for presets    Shift+arrows resize
+窗口与控件	Window & control
+按住 Ctrl 多选    Shift 整窗    Enter 确认	Ctrl multi-select    Shift whole window    Enter confirms
+单击添加或移除    Shift 整窗    Enter 合并	Click to toggle    Shift whole window    Enter combines
+已选择滚动区域	Scroll area set
+点击区域内自动滚动    空格或 Ctrl+点击 手动滚动	Click inside to auto-scroll    Space or Ctrl+click to scroll manually
+拖选内容区域或单击窗口    Ctrl 松开自定义滚动	Drag or click a window    Ctrl on release for custom scrolling
+单击取色    Shift + 单击复制 RGB    空格 / ± 缩放	Click to pick    Shift+click copies RGB    Space / ± zoom
+滚轮 倍率    Tab 外形    N 底片    S 平滑	Wheel zoom    Tab shape    N negative    S smooth
+拖动测量距离    Ctrl + C 复制坐标或距离	Drag to measure    Ctrl+C copies coordinates or length
+Tab 阅读模式    滚轮 调范围    + / − 明暗    拖动固定矩形	Tab reading    Wheel size    ± light    Drag fixed rectangle
+屏幕标尺	Screen ruler
+R 矩形    Tab 换向    U 单位    D 校准    M 放大镜	R rectangle    Tab rotate    U unit    D calibrate    M lens
+拖出第一条边    再单击确定夹角    Ctrl + C 复制	Drag first side, then click to set angle    Ctrl+C copies
+空格 冻结	Space to freeze
+空格 实时	Space for live
+· 暂停	· Paused
+点击或按 P 继续    Esc 退出	Click or P to resume    Esc exits
+点击选择放大起点    Esc 退出	Click zoom origin    Esc exits
+Esc 退出	Esc to exit
+屏幕标尺  ·  PrismSnap	Screen ruler  ·  PrismSnap
+下方区域拖动，右端改变长度。双击刻度设为零点，右键打开工具。	Drag the lower edge to move, right edge to resize. Double-click to zero. Right-click for tools.
+屏幕标尺校准	Calibrate ruler
+此显示器的对角线长度（英寸）	Screen diagonal (inches)
+每英寸的像素数（PPI）	Pixels per inch (PPI)
+，0 恢复默认值	, 0 resets
+水平	Horizontal
+垂直	Vertical
+重置位置和零点	Reset position and origin
+输入每英寸像素数…	Enter PPI…
+输入屏幕对角线…	Enter screen diagonal…
+点到点距离	Distance
+矩形面积	Area
+测量后自动复制	Auto-copy measurements
+复制当前读数	Copy reading
+标线颜色…	Guide color…
+已锁定   空格释放	Locked   Space unlocks
+双击设零点   ·   右键更多	Double-click to zero   ·   Right-click for more
+完成  F8	Done  F8
+取消  Esc	Cancel  Esc
+请缓慢向下滚动	Scroll down slowly
+正在滚动截图	Scrolling capture
+滚动选区过小。请框选至少 48 × 100 像素的内容区域，并尽量避开固定工具栏。	Select an area of at least 48 × 100 px. Avoid fixed toolbars.
+找不到滚动窗口，请把滚动内容放在屏幕前方。	No scrollable window found. Bring it to the front.
+已达到单张长图的尺寸上限，已保留当前拼接结果。	Image limit reached. The current result is kept.
+目标窗口被遮挡，已停止滚动。	Target obscured. Scrolling stopped.
+目标窗口未接受滚轮请求，请按 Ctrl 进行手动滚动截图。	Window did not accept scrolling. Hold Ctrl to scroll manually.
+鼠标位置发生变化，已停止自动滚动。	Pointer moved. Automatic scrolling stopped.
+相邻画面重叠不足，已停止拼接。请框选主要内容区，避开动画和固定栏，或按 Ctrl 手动慢滚。	Insufficient overlap. Avoid fixed bars and animation or hold Ctrl to scroll slowly.
+没有检测到向下滚动。请先回到页面顶部，再拖选可滚动的内容。按住 Ctrl 松开鼠标可使用手动滚动。	No downward movement. Start at the top and select scrollable content. Hold Ctrl on release for manual scrolling.
+滚动截图	Scrolling capture
+顶部收起 / 展开	Collapse / expand
+保存并关闭	Save and close
+开始绘图	Start drawing
+不操作	Do nothing
+保存贴图中的修改吗？	Save changes to this pin?
+将修改写回	Write changes back
+保存贴图	Save pin
+贴图已保存	Pin saved
+裁剪到选区	Crop to selection
+选择区域	Select area
+从剪贴板新建贴图	Pin clipboard image
+重新截图贴屏	Capture a new pin
+绘图扩展	Drawing tools
+柔化模糊	Soft blur
+虚线描边	Dashed stroke
+荧光笔平头	Flat highlighter tip
+贴图窗口	Pinned images
+上一张	Previous
+下一张	Next
+收起到顶部	Collapse to top
+全部贴顶排列	Arrange along top
+全部收起到顶部	Collapse all to top
+关闭全部贴图	Close all pins
+确认关闭所有贴图吗？	Close all pinned images?
+撤销裁剪	Undo crop
+恢复裁剪	Redo crop
+对象与画布	Objects & canvas
+选取与移动标注	Select and move annotations
+编辑文字 / 编号	Edit text / number
+应用当前颜色和样式	Apply current color and style
+复制所选对象	Duplicate selection
+移到最前	Bring to front
+移到最后	Send to back
+删除所选对象	Delete selection
+选择整个画布	Select entire canvas
+合并标注到画面	Flatten annotations
+自动拉直	Straighten
+全部贴图横向拼接	Join pins horizontally
+全部贴图纵向拼接	Join pins vertically
+标题与显示	Title & view
+修改此贴图标题…	Edit pin title…
+贴图标题	Pin title
+打开图片位置	Open image location
+请先截取一次区域，再使用「上次区域」。	Capture a region before using Last region.
+目标窗口不可见，请切换到需要捕获的窗口再试。	Target window is not visible. Switch to it and try again.
+转码与提取	Convert
+恢复片段	Recover clips
+选择录制范围、声音和保存位置	Area, audio and destination
+录制范围	Capture area
+范围 ▾	Area ▾
+框选区域	Region
+显示鼠标	Show pointer
+点击光圈	Click halo
+刷新摄像头	Refresh cameras
+保存格式	Format
+MP3 · 纯音频	MP3 · Audio
+精细 · 大文件	Fine · Large
+高清 · 推荐	HD · Balanced
+超高画质	Ultra
+选择设备	Devices
+使用系统默认音频设备	Default audio devices
+延迟或开始时间	Delay or start
+时长或结束时间	Length or end
+定时录制…	Schedule…
+暂停与继续按 Ctrl + Alt + F8，停止按 Ctrl + Alt + F9	Ctrl+Alt+F8 pause or resume · Ctrl+Alt+F9 stop
+打开文件夹	Folder
+上次录制 ▾	Last take ▾
+●　开始录制	●　Record
+保存工程	Project
+预览成片	Preview
+打开媒体或工程	Open media or project
+工具 ▾	Tools ▾
+剪辑范围　·　秒	Clip range　·　sec
+设为入点	Set in
+设为出点	Set out
+画面与标注	Video & notes
+自由画笔	Freehand
+缩放中心	Zoom center
+移动标注	Move
+按时长剪切…	Cut by duration…
+打开完整绘图面板…	Open full drawing panel…
+● 珊瑚红	● Coral
+● 琥珀黄	● Amber
+● 松石绿	● Teal
+○ 白色	○ White
+全程	All
+此后 3 秒	Next 3 s
+此后 5 秒	Next 5 s
+到结尾	To end
+选“缩放中心”后单击定位或拖框放大。未设置区间时作用于全片。	Select Zoom center and click or drag an area. Without a range, zoom applies to the whole clip.
+重新编辑绘图层…	Edit drawing layer…
+显示起点	Show from
+显示终点	Show until
+应用修改	Apply
+删除标注	Delete
+上方可修改颜色。选择“移动标注”后在画面上拖动对象。	Change color above. Select Move to drag an object in the preview.
+区间起点	From
+区间终点	Until
+添加删除段	Add cut
+添加缩放段	Add zoom
+缩放过渡	Transition
+快速  ·  0.5 秒	Fast  ·  0.5 s
+中速  ·  1 秒	Medium  ·  1 s
+慢速  ·  1.5 秒	Slow  ·  1.5 s
+从头删到此处	Cut to here
+从此删到结尾	Cut to end
+更新区间	Update
+移除区间	Remove
+时间按原始视频计算。请先设定放大倍数和中心，再添加缩放段。	Time follows the source. Set zoom and center before adding a zoom range.
+插入位置	Position
+页眉与样式	Header & style
+预览标题	Preview title
+加入列表	Add to list
+删除列表项	Remove title
+列表中的标题均会导出。双击列表项可取回编辑。	All listed titles will be exported. Double-click one to edit it.
+导出设置	Export settings
+GIF  ·  动图	GIF  ·  Animation
+MP3  ·  仅音频	MP3  ·  Audio
+M4A  ·  仅音频	M4A  ·  Audio
+原始宽度	Source width
+小文件	Small file
+使用上方最大宽度	Use max. width
+自定义像素尺寸	Custom size
+原片 25%	Source 25%
+原片 33%	Source 33%
+原片 50%	Source 50%
+原片 75%	Source 75%
+GIF 颜色数与每秒帧数	GIF colors & FPS
+无抖动	No dither
+有序抖动  ·  Bayer	Ordered  ·  Bayer
+导出音量与音频码率	Volume & bitrate
+存帧	Frame
+直接双击仍显示面板，随系统启动可选隐藏或显示	Double-click to show the toolbar. Choose whether to hide it at sign-in.
+查看	View
+帮助	Help
+主屏幕	Main display
+屏幕	Display
+{date} 日期      {time} 时间      {ms} 毫秒      重名自动编号	{date} day      {time} time      {ms} milliseconds      Auto-number duplicates
+正在运行的棱镜截图暂未接收文件。请打开编辑器并拖入文件。	PrismSnap has not received the files. Drag them into the editor.
+单次打开的文件太多。	Too many files. Open a smaller group.
+渐进式 JPEG	Progressive JPEG
+优化霍夫曼表	Optimize Huffman tables
+无损压缩	Lossless compression
+增强 YUV 色彩转换	Enhanced YUV conversion
+隔行扫描	Interlaced
+实验格式，仅保存合并的图片。	Experimental. Saves a single flattened picture.
+实验格式，保留原始底图。特殊样式将转为可移动的图片层。	Experimental. Keeps the unmarked original. Special effects become movable image layers.
+覆盖时保留原文件修改时间	Keep the original modification time
+请使用新文件名保留原件。	Choose a different name to keep the original.
+缺少 PNG 图像	PNG image missing
+PNG 分段越界	PNG chunk out of range
+PNG 首段错误	Invalid PNG header
+图片尺寸超限	Image dimensions exceed the limit
+PNG 尾段损坏	Damaged PNG end chunk
+不支持多幅底图	Multiple base images are unsupported
+PNG 数据不完整	Incomplete PNG data
+PNG 长宽不一致	PNG dimensions do not match
+文件长度超限或内容不完整	File too large or incomplete
+未找到受支持的工程尾段	No supported project trailer
+工程结束标记与预期不符	Unexpected end marker
+标注位置越界	Invalid annotation position
+分段长度无效	Invalid chunk length
+绘图段重复或不完整	Duplicate or incomplete drawing
+画布标记错误	Incorrect canvas identifier
+绘图分段越界	Drawing data out of range
+元数据缺失	Missing metadata
+元数据长度无效	Invalid metadata length
+未知的附加分段	Unknown extension block
+附加分段未结束	Incomplete extension block
+绘图头不匹配	Unknown drawing header
+无效比例	Invalid scale
+图层数量超限	Too many layers
+缺少标注	Missing annotations
+标注解压后过大	Annotations exceed the size limit
+标注数量超限	Too many annotations
+标注长度与版本不符	Unexpected annotation length for this version
+累计图像像素超限	Combined pixel count exceeds the limit
+图片过大	Image too large
+工程过大	Project too large
+请选择 .fsc 或 .fscx	Select .fsc or .fscx
+写入后复核失败	Saved file validation failed
+标注坐标越界	Invalid annotation coordinates
+坐标超出范围	Coordinate out of range
+标注长度超限	Annotation too long
+标注截断	Truncated annotation
+文字不完整	Incomplete text
+字体记录不完整	Incomplete font record
+非数值阴影	Invalid shadow value
+缺少图像对象的 PNG 图层	Image layer is missing
+折线顶点过多	Too many vertices
+无效折线	Invalid polyline
+标注数据过大	Annotation data too large
+图片对象未关联	Unlinked image
+折线至少需要两个顶点	A polyline needs two or more points
+对象需要转换为图片层	Convert this object to an image layer
+未识别的绘图对象	Unknown drawing object
+空图层无法导出，请保存棱镜工程	Empty layer. Save as a PrismSnap project
+图层过大	Layer too large
+标注过多	Too many annotations
+当前工程按只读方式导入，请另存副本。	Read-only import. Save a copy.
+对象  ·  导入副本	objects  ·  Imported copy
+读取工程	Open project
+·  仅底图  ·  导入副本	·  Base only  ·  Imported copy
+兼容工程副本	Export layered copy
+导出当前页，保留独立对象。特殊外观转换为可移动的透明图片层。	Keep objects on this page. Special effects become movable image layers with transparency.
+实验性互通。兼容格式导入导出为实验性功能。建议同时保留棱镜工程。	Experimental layered project support. Round-trip opening in external legacy tools is experimental. Keep a PrismSnap copy too.
+请留意，工程包含未遮挡的原始底图。交付脱敏图片请导出 PNG。	The project includes the original behind any redactions. Share a flattened PNG instead.
+图片层转换	As images
+导出可编辑的分段文字（实验性）	Export editable rich text (experimental)
+仅对兼容的文字生效。字体、换行与外观请在接收端核对。	For supported text only. Check fonts, line breaks and layout in the receiving app.
+导出工程副本…	Save a copy…
+已另存工程副本	Saved project copy
+帧	frames
+多窗口	Windows
+校准标尺	Calibrate ruler
+兼容工程副本…	Export layered copy…
+工程副本（试验）	Layered copy (experimental)
+支持的文件	Supported files
+标注未载入。是否只读取未加标注的 PNG 底图？	Annotations were not loaded. Open the unmarked PNG base?
+以下快捷键已被占用或格式有误，请在设置中调整。	These shortcuts are invalid or already in use. Edit them in Settings.
+回到编辑器	Back to editor
+工程文件请使用 .psvideo 扩展名。	Use .psvideo for a project.
+停止当前导出？	Stop this export?
+保存剪辑更改？	Save changes to the project?
+继续导出可返回到剪辑器。确认关闭后，未完成的导出会停止。	Return to the editor to keep exporting. Closing stops the current export.
+将时间范围、剪切、标注、标题和缩放保存为工程。继续编辑时需要保留原始媒体文件。	Save the time range, cuts, annotations, titles and zooms. Keep the original media to continue editing.
+停止并关闭	Stop and close
+继续导出	Keep exporting
+保存工程…	Save project…
+放弃更改	Discard changes
+正在查找摄像头，请稍后再试。	Detecting cameras. Try again shortly.
+文件不存在。	File not found.
+在语言选项中安装光学字符识别包，返回后会自动刷新。	Install OCR in Language options. The list refreshes when you return.
+未能启动编辑器。	Could not open the external editor.
+每次另存为	Always use Save As
+在语言设置中安装	Install in Language settings
+编辑宽高须为偶数，并且不能大于原片。	Use even dimensions no larger than the source.
+编辑尺寸	Editing size
+原始尺寸	Original size
+较小尺寸	Smaller size
+超过原始尺寸	Larger than the source
+编辑宽度	Editing width
+编辑高度	Editing height
+保持宽高比	Lock aspect ratio
+实际编辑尺寸	Canvas size
+标注和缩放以编辑尺寸为准，原视频保持不变。	Draw and zoom at this size. The original video stays intact.
+选择编辑尺寸	Choose editing size
+视频编辑尺寸	Video editing size
+开始编辑	Start editing
+缩小后，奇数宽高会向下取整为偶数。	When reducing, odd dimensions are rounded down to even pixels.
+请输入有效宽高，范围从 2 像素到原片尺寸。	Enter a size between 2 pixels and the original dimensions.
+请先转换为可播放的录制格式。	Convert the recording to a playable format first.
+请先选择文件。	Select a file first.
+转换结果已移动或删除。	The converted file has been moved or deleted.
+未知的屏幕范围。	Unknown capture area.
+请先确认新的录制范围。	Confirm the new recording area first.
+显示器已变更，请重新选择录制范围。	Displays changed. Choose a recording area again.
+刷新显示器	Refresh displays
+显示区域已变更，自动截图已停止。	Display area changed. Timed capture stopped.
+去任务栏	No taskbar
+隐藏任务栏	Exclude taskbar
+未找到文件。	File not found.
+此位置未能完成回收，请检查文件和回收站。	The file could not be moved. Check the file and Recycle Bin.
+横向括号	Horizontal bracket
+按住 Ctrl 拖动括号可自动选择方向。	Hold Ctrl while dragging to choose the bracket direction.
+复制此处所有标签到	Copy these tabs to
+移动此处所有标签到	Move these tabs to
+打开默认文件夹	Open default folder
+打开上次使用的文件夹	Open last folder
+直接打开已保存文件，允许外部编辑器修改它	Open the saved file and allow the other editor to modify it
+自动增强	Auto enhance
+按原尺寸识别	Original size
+小字增强	Small text
+对比度增强	High contrast
+只处理识别用的副本，小图最多放大三倍，原图保持不变。	Only the OCR copy is enlarged up to 3×. The original stays unchanged.
+找不到指定的位置。	The selected location was not found.
+音频数据的帧格式有误。	Invalid audio frame alignment.
+石墨黑	Graphite
+保存离线教程…	Save guide…
+未注册	Not assigned
+离线网页	Offline web page
+离线教程已保存	Offline guide saved
+保存离线教程失败。	Could not save the guide.
+仅支持 HTML 和 Markdown 教程。	Choose an HTML or Markdown file.
+组件检查	Component check
+桌面运行环境	Desktop runtime
+工具返回了未知的版本信息。	The tool returned an unknown version.
+图像编解码	Image codecs
+请重新解压完整程序包。	Extract all files from the application package.
+请在 Windows 语言设置中添加文字识别。	Install text recognition in Windows language settings.
+媒体工具	Media tools
+视频与声音编码	Video and audio encoders
+录屏与摄像头接口	Screen and camera inputs
+视频剪辑滤镜	Video filters
+检查超时，请核对组件目录。	The check timed out. Verify the component folder.
+需要 ffmpeg.exe 和 ffprobe.exe。	Both ffmpeg.exe and ffprobe.exe are required.
+请检查 FFmpeg 版本及配套文件。	Check the FFmpeg version and support files.
+正在检查本机组件…	Checking local components…
+选择包含 FFmpeg 的 bin 目录	Choose the FFmpeg bin folder
+自动查找程序目录、tools 文件夹和系统路径	Search the application folder, tools and system paths
+只检查本机组件和识别语言，不读取摄像头或麦克风。	Checks local tools and OCR languages without opening your camera or microphone.
+请选择可信的 FFmpeg 目录，再点“检查”。检查时会运行其中的 ffmpeg.exe 和 ffprobe.exe。	Choose a trusted FFmpeg folder. Check runs ffmpeg.exe and ffprobe.exe from that folder.
+选择目录…	Choose folder…
+自动查找	Auto-detect
+检查	Check
+FFmpeg 位置	FFmpeg location
+目录已改变，请重新检查。	Folder changed. Run the check again.
+所需组件均已就绪。	All required components are ready.
+黄色标记列出缺少或异常的组件。	Items highlighted in amber are missing or unavailable.
+组件位置已保存。	Component location saved.
+便携目录只读，本次不会保存设置。请将整个程序包解压到可写目录。	This portable folder is read-only. Extract the package to a writable folder to save settings.
+设置文件读取失败。已加载默认设置，下次写入前会保留原文件副本。	Settings could not be read. Defaults are active. The original file will be backed up before saving.
+请使用所选的文件扩展名。	Use the selected file extension.
+部分音轨或画面损坏，已保留可用内容。	Some audio or video was damaged. Usable tracks were recovered.
+弧形文字角度  °	Text arc  °
+上弧	Arch up
+下弧	Arch down
+平直	Straight
+Prism · 弧形文字	Prism · Curved text
+保留棱镜编辑信息（含原图层）	Keep PrismSnap edits and original layers
+可在棱镜中继续编辑特殊标注。其他程序可能移除此信息。	Keep special annotations editable in PrismSnap. Other apps may remove this data.
+已恢复编辑信息	Editing data restored
+棱镜编辑信息已失效，已使用文件中现有的图层。	The editing data no longer matches. Using the file’s current layers.
+编辑信息过大，请关闭保留编辑信息或保存棱镜工程。	Too much editing data. Turn off Keep edits or save a PrismSnap project.
+图像对象缺少原始图层	Missing original image layer
+等待开始	Waiting to start
+系统没有接受保持唤醒请求，请检查电源设置后再试。	Windows did not accept the stay-awake request. Check power settings and try again.
+自动截图已停止	Auto capture stopped
+按住 Ctrl 打开或拖入文件，保留当前工作区	Hold Ctrl when opening or dropping files to stay in the current workspace
+Enter 换行   Ctrl+Enter 确认	Enter for a new line   Ctrl+Enter to apply
+使用水印原始像素	Original watermark size
+拖动水印定位，拖右下角或滚轮调大小。双击恢复原始尺寸，按住空白处查看原图。	Drag to move. Drag the corner or scroll to resize. Double-click for original size. Hold outside the mark to see the source.
+按住预览区查看原图	Hold the preview to see the original
+默认邮件程序…	Default mail app…
+主题或正文含有无效字符。	Remove invalid characters from the subject or body.
+使用默认邮件程序	Use default mail app
+未勾选时保存 EML 草稿	Clear to save an EML draft
+未能打开支持 Simple MAPI 的默认邮件程序。请先保存 EML 草稿。	The default mail app could not open Simple MAPI. Save an EML draft first.
+截图到新标签  Q	Capture in a new tab  Q
+静态图按空格适合窗口	Space fits still images to the window
+Ctrl 多选    Shift 预览    Tab 切换整窗    Enter 确认	Ctrl selects more    Shift previews    Tab toggles window    Enter confirms
+单击添加或移除    Shift 预览    Tab 切换整窗    Enter 合并	Click to toggle    Shift previews    Tab toggles window    Enter combines
+录制快捷键方案	Recording shortcut presets
+经典暂停与缩放	Classic pause and zoom
+保留当前的停止录制快捷键。	Keep the current stop shortcut.
+保存后音轨短于画面。已保留原片段，请检查音频来源并重试。	Audio ends before the video. The original clips were kept. Check your audio source and try again.
+拖过刻度测量两点距离，双击设置零点。下方拖动，右端调整长度。	Drag across ticks to measure a span. Double-click to zero. Drag the base to move or the end to resize.
+拖动或点两个对角    R 直线    U 单位    Ctrl+C 复制	Drag or click opposite corners    R line    U units    Ctrl+C copy
+拖动或点两次    Ctrl 对齐    R 矩形    U 单位    M 放大镜	Drag or click twice    Ctrl align    R rectangle    U units    M lens
+依次点中心和两端    或拖出第一条边    Ctrl+C 复制	Click the centre and both ends, or drag the first arm    Ctrl+C copy
+通用	General
+细线（1 像素）	Fine line (1 px)
+显示放大区域	Show lens
+X 换线    L 放大镜    I 细线    Ctrl+C 复制读数	X guides    L lens    I fine line    Ctrl+C copy reading
+内嵌 JPEG 预览	Embedded JPEG
+通用色阵列预览	Generic Bayer preview
+相机解码器	Camera decoder
+导入相机原片	Import camera RAW
+导入相机原片…	Import camera RAW…
+RAW 只读	Read-only RAW
+相机 RAW 原片	Camera RAW
+图像来源	Image source
+正在解码…	Decoding…
+导入到编辑器	Open in editor
+由相机解码器处理原始数据。图像以 8 位 sRGB 导入，保存时另选文件。	The camera decoder processes the raw image. Import as 8-bit sRGB and save to a separate file.
+使用文件内的 JPEG。尺寸和细节取决于相机生成的预览图。	Use the embedded JPEG. Resolution and detail depend on the camera preview.
+按标准色阵列生成近似预览。未套用相机色彩配置、镜头或白平衡校正。	Approximate Bayer preview without a camera profile, lens correction or white balance.
+此来源解码失败，请切换图像来源。	Could not decode this source. Select another one.
+此文件未能解码，请检查相机型号及文件完整性。	Cannot decode this file. Check the camera model and file integrity.
+预览图已改变，请重新打开文件。	The preview has changed. Reopen the file.
+未导入	Not imported
+沿用未改动的原始对象记录	Keep unchanged source object records
+完整保留未改动或仅整像素平移的 IEVB 标注字段。可能含原始批注，编辑过的对象会重新生成。	Keep IEVB fields for unchanged objects or whole-pixel moves. Original comments may be included. Modified objects are rebuilt.
+可沿用的标注	Reusable objects
+请选择一种编辑信息。	Choose one type of editing data.
+原始对象记录不完整	The source object record is incomplete.
+上次区域的屏幕已变更，请重新选择。	The display for the previous area has changed. Select it again.
+显示器已变更，录制已停止。请重新选择录制范围。	Display configuration changed. Recording has stopped. Select the area again.
+像素对比	Compare pixels
+像素对比…	Compare pixels…
+从文件选择对照图	Choose an image from disk
+交换两张图	Swap images
+滑动对照	Wipe
+差异图	Difference map
+半透明叠放	Blend
+最大通道差大于此值的像素计为不同	A difference above this value in any channel counts as a changed pixel
+容差	Tolerance
+归零	Reset
+滚轮缩放，右键拖动平移	Scroll to zoom. Right-drag to pan.
+差异像素	Different pixels
+占比	Percentage
+最大通道差	Max. channel error
+平均绝对差	Mean absolute error
+导出差异图…	Save difference map…
+保存报告…	Save report…
+保存报告	Save report
+导出差异图	Save difference map
+阈值内	Within tolerance
+超过容差	Above tolerance
+仅 A	A only
+仅 B	B only
+从 B 右侧选择一幅图，也可以将文件拖到这里。	Select an image to the right of B or drop a file here.
+正在对比像素…	Comparing pixels…
+差异范围	Difference bounds
+全部像素一致	Every pixel matches
+所有通道差均在容差内	All channel differences are within tolerance
+按左上角对齐，比较原始尺寸的 RGBA 像素	RGBA pixels at original size, aligned at top left
+尺寸不同，缺少的像素始终计为差异	Different sizes. Missing pixels always count as differences.
+请使用其他文件名，并保留所选格式。	Choose another file name and keep the selected format.
+对照画布超过八千万像素，请裁剪后再试。	The comparison area exceeds 80 million pixels. Crop before comparing.
+分别选择 A 和 B，或拖入两张图片。	Choose A and B or drop two images here.
+放大取景	Zoom preview
+隐藏预览，保留本段放大	Hide preview and keep zooming
+放大后的桌面范围，过渡动画和摄像头在成片中显示	Target desktop crop. Transitions and the camera appear in the saved video.
+取景预览已关闭，放大效果仍会保存。	Preview closed. Zoom will still be applied on save.
+本次录制或剪辑已达到 512 个放大区间。	This recording or edit has reached the limit of 512 zoom intervals.
+点击原图中的词，定位到识别结果	Click a word in the image to find it in the text
+正文已修改，恢复原文后可以重新定位	Text edited. Restore the original text to use image links again.
+已定位到原图文字	Selected the word in the image
+已取消识别，保留原有文字	Recognition stopped. Previous text kept.
+停止识别	Stop OCR
+沿用原始对象的兼容字段	Preserve compatible source fields
+保留原始 IEVB 字段与批注，更新整像素位移和兼容的外观属性。其他对象会重新生成。	Preserve original IEVB fields and comments, applying whole-pixel moves and compatible style updates. Other objects are rebuilt.
+其中更新外观	With style updates
+该原始对象的样式需要重建	The source object's style requires rebuilding
+分段文字样式或字符范围无效。	Invalid text formatting or character range.
+请只粘贴纯文本。	Paste plain text only.
+文字过长或样式过多，请分成多个文字对象。	Split this long or heavily formatted text into separate annotations.
+请输入标注文字。	Enter annotation text.
+段落对齐	Paragraph alignment
+粗体  Ctrl+B	Bold  Ctrl+B
+斜体  Ctrl+I	Italic  Ctrl+I
+下划线  Ctrl+U	Underline  Ctrl+U
+删除线  Ctrl+Shift+X	Strikethrough  Ctrl+Shift+X
+清除样式	Clear style
+文字底色	Highlight text
+清除底色	Remove highlight
+清除所选文字的格式	Clear formatting for selected text
+字号范围为 1 至 2048。	Text size must be 1 to 2048.
+选中文字后设置样式。Enter 换行，Ctrl + Enter 完成。	Select text to format it. Enter starts a new line. Ctrl + Enter confirms.
